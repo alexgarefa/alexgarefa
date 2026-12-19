@@ -23,6 +23,12 @@ Registro vivo das decisões tomadas neste projeto.
   - Coautor: **Luis Antonio Bassora** (confirmado na página da Atena Editora, 2020).
   - **UNORP → atual UNORTE** (mesma instituição, Rua Ipiranga 3460, São José do Rio Preto). Site usa "UNORP, atual UNORTE" no LER e "UNORTE" na formação.
 - **2026-12-18 — Acessibilidade e básicos:** skip link "Pular para o conteúdo", `@media (prefers-reduced-motion: reduce)` e `public/robots.txt` liberando tudo.
+- **2026-12-18 — Imagens no site (referências do usuário):** o usuário enviou 3 imagens (retrato conceitual ISOBUS, selfie real e banner "Tecnologia que conecta o campo ao futuro"). O gerador de imagens do OpenCode (`opencode/muse-image-2.0`) falhou com `Invalid credential` — conta do app sem acesso válido aos modelos de imagem (`muse-image-2.0`, `seedream-5.5`, `grok-imagine-image-2.0`). Solução aplicada: usar as próprias imagens do usuário, processadas localmente (PowerShell + `System.Drawing`):
+  - `public/assets/retrato.jpg` (800×1000, crop 4:5, ~142 KB) — **arte/ilustração gerada por IA** (retrato conceitual ISOBUS) no hero, card de 340 px com barra verde; `alt` deixa claro que é ilustração. O selfie real foi testado antes e descartado a pedido do usuário ("a foto não ficou legal").
+  - `public/assets/banner-campo.jpg` (1600×800, 157 KB) — banner em faixa full-bleed logo após o hero (`max-height: 560px`).
+  - A imagem conceitual (retrato ISOBUS gerado por IA) é a usada no hero; o selfie não é publicado.
+  - Pendente opcional: quando a credencial de imagem funcionar, gerar retrato e banner limpos (sem texto embutido) no clima das referências.
+- **2026-12-18 — Revisão de tom ("autoridade sem mentir, nada exagerado"):** conferido o texto inteiro. Ajustes: Hero ("cofundador na frente técnica" da SmartChild); Atuação card 1 ("Desenvolvimento de firmware em C/C++ apoiado em boas práticas..."); card 3 ("Integração e diagnóstico entre ECUs..."); Pesquisa ("O tema também foi publicado como capítulo... em coautoria com..."); Competências reorganizada em **foco** (Firmware, controle e ISOBUS no centro) x **bagagem** ("Também já utilizei: Python · SQL · AutoCAD"), sem misturar tudo como expertise.
 
 ## Pontos de melhoria mapeados (backlog)
 
@@ -41,3 +47,4 @@ Registro vivo das decisões tomadas neste projeto.
 - [ ] Confirmar o domínio público do Cloudflare Pages e então adicionar `og:url`, `canonical`, `sitemap.xml` e usar URL absoluta em `og:image` / `twitter:image`.
 - [ ] Confirmar se o deploy no Cloudflare Pages está ativo (nenhum `*.pages.dev` testado resolveu em 2026-12-18).
 - [ ] (Opcional) Ativar Email Address Obfuscation no painel da Cloudflare.
+- [ ] (Opcional) Refazer retrato/banner com geração de imagem (sem texto embutido) quando a credencial do provider de imagem estiver válida; hoje o banner usa o texto embutido da referência ("eletrônica, automação e telemetria", com legendas em inglês).

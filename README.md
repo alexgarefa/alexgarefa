@@ -17,7 +17,10 @@ Repositório **privado** que guarda o site estático do portfólio pessoal, a me
 └── public/
     ├── index.html                      # Página do portfólio (Cloudflare Pages)
     ├── og-image.png                    # Card de compartilhamento (1200×630)
-    └── robots.txt                      # Indexação liberada
+    ├── robots.txt                      # Indexação liberada
+    └── assets/
+        ├── retrato.jpg                 # Arte de Alex Garefa (hero, 800×1000)
+        └── banner-campo.jpg            # Banner "campo" full-bleed (1600×800)
 ```
 
 ## Deploy (Cloudflare Pages)

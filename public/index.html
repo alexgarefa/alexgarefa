@@ -187,12 +187,50 @@
       pointer-events: none;
     }
 
-    .hero .wrap { position: relative; }
+    .hero .wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 48px;
+      align-items: center;
+    }
 
     .hero-content {
       position: relative;
       z-index: 1;
-      max-width: 750px;
+    }
+
+    .hero-photo {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      justify-self: end;
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 4 / 5;
+      background: #0b1a15;
+      border: 1px solid #ffffff26;
+      box-shadow: 0 24px 60px #00000055;
+    }
+
+    .hero-photo::before {
+      content: '';
+      position: absolute;
+      left: -1px;
+      top: -1px;
+      width: 56px;
+      height: 3px;
+      background: var(--green);
+      z-index: 2;
+    }
+
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      filter: saturate(0.92) contrast(1.03);
     }
 
     .eyebrow {
@@ -303,6 +341,23 @@
       font-size: 12px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
+    }
+
+    /* Banner */
+    .banner {
+      padding: 0;
+      background: var(--deep);
+      border-top: 1px solid #ffffff14;
+      border-bottom: 1px solid #ffffff14;
+      overflow: hidden;
+    }
+
+    .banner img {
+      display: block;
+      width: 100%;
+      max-height: 560px;
+      object-fit: cover;
+      object-position: 50% 45%;
     }
 
     /* Sections */
@@ -611,6 +666,14 @@
       }
 
       .hero-visual { display: none; }
+      .hero .wrap {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .hero-photo {
+        justify-self: start;
+        width: min(260px, 72%);
+      }
       .hero-pillars {
         grid-template-columns: 1fr;
         gap: 14px;
@@ -697,7 +760,7 @@
         <div class="hero-content">
           <div class="eyebrow">Embedded C/C++ · Controle · ISOBUS · Automação de máquinas</div>
           <h1>Alex Sandro<br><em>Garefa.</em></h1>
-          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da SmartChild. Meu ofício é firmware em C/C++, controle em malha fechada e ISOBUS aplicados à automação de máquinas — com uma trajetória que passou por elétrica, pesquisa e indústria antes de chegar ao código.</p>
+          <p>Engenheiro de software embarcado na HYDAC e cofundador na frente técnica da SmartChild. Meu ofício é firmware em C/C++, controle em malha fechada e ISOBUS aplicados à automação de máquinas — com uma trajetória que passou por elétrica, pesquisa e indústria antes de chegar ao código.</p>
           <div class="actions">
             <a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a>
             <a class="btn outline" href="#contato">Entre em contato</a>
@@ -708,8 +771,15 @@
             <div class="hero-pillar"><b>Lab ao campo</b><span>Validação e entrega real</span></div>
           </div>
         </div>
+        <figure class="hero-photo">
+          <img src="assets/retrato.jpg" alt="Ilustração de Alex Sandro Garefa em uma bancada de engenharia embarcada, com painéis ISOBUS (ISO 11783), CAN e telemetria" width="800" height="1000" fetchpriority="high" decoding="async">
+        </figure>
         <div class="hero-note">ISOBUS · J1939 · CANopen · TTControl · C/C++</div>
       </div>
+    </section>
+
+    <section class="banner" aria-label="Automação de máquinas agrícolas e industriais">
+      <img src="assets/banner-campo.jpg" alt="Trator em lavoura ao anoitecer com sobreposição de telemetria; em primeiro plano, bancada com caderno, notebook e módulos eletrônicos CAN/ISOBUS" width="1600" height="800" loading="lazy" decoding="async">
     </section>
 
     <section id="sobre">
@@ -751,7 +821,7 @@
           <article class="card">
             <div class="num">01</div>
             <h3>Firmware, arquitetura &amp; HAL</h3>
-            <p>Desenvolvimento em C/C++ com boas práticas de engenharia de software moderna: arquitetura modular, bibliotecas reutilizáveis, HAL, sensores, memória retentiva e portabilidade entre plataformas.</p>
+            <p>Desenvolvimento de firmware em C/C++ apoiado em boas práticas de engenharia de software: arquitetura modular, bibliotecas reutilizáveis, HAL, sensores, memória retentiva e portabilidade entre plataformas.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">C / C++</span>
@@ -777,7 +847,7 @@
           <article class="card">
             <div class="num">03</div>
             <h3>Redes, IHMs &amp; integração</h3>
-            <p>Arquitetura e diagnóstico envolvendo ECUs distribuídas, protocolos ISOBUS e J1939, telemetria sobre CAN e interfaces gráficas embarcadas com VT-Designer e Qt.</p>
+            <p>Integração e diagnóstico entre ECUs distribuídas, protocolos ISOBUS e J1939, telemetria sobre CAN e interfaces gráficas embarcadas com VT-Designer e Qt.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">ISOBUS</span>
@@ -944,7 +1014,7 @@
           <article class="card span-2">
             <div class="num">03 / Pesquisa · 2017–2020</div>
             <h3>Robô móvel de equilíbrio dinâmico</h3>
-            <p>No CONIC 2017, “Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink”; em 2018, “Teste de controlador para um robô de equilíbrio dinâmico”. O trabalho também deu origem a um capítulo publicado pela Atena Editora em 2020, abordando interface Simulink, Arduino, sensores inerciais, controle LQR e filtro de Kalman. Coautores: Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo.</p>
+            <p>No CONIC 2017, “Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink”; em 2018, “Teste de controlador para um robô de equilíbrio dinâmico”. O tema também foi publicado como capítulo pela Atena Editora em 2020, em coautoria com Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo, abordando interface Simulink, Arduino, sensores inerciais, controle LQR e filtro de Kalman.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">MATLAB / Simulink</span>
@@ -969,32 +1039,33 @@
           <div class="kicker">05 / Competências</div>
           <div>
             <h2>Conhecimento aplicado.</h2>
-            <p>Linguagens, plataformas, protocolos e práticas que conectam firmware, hardware e controle.</p>
+            <p>Firmware, controle e ISOBUS no centro; o restante é bagagem de outras frentes.</p>
           </div>
         </div>
         <div class="skills">
           <article class="skill">
             <h3>Firmware &amp; software</h3>
-            <p>Embedded C · C++ (OOP)<br>FreeRTOS · Linux SoC<br>Python · CMake<br>Git (submodules) · SQL</p>
+            <p>Embedded C · C++ (OOP)<br>FreeRTOS · Linux SoC<br>Git (submodules) · CMake<br>HAL · máquinas de estados</p>
           </article>
           <article class="skill">
             <h3>Hardware &amp; validação</h3>
-            <p>TTControl (TTC32 / TTC2000)<br>STM32 · NXP LPC · Rexroth<br>HAL · EEPROM / FEE<br>JIGA · Lab &amp; campo</p>
+            <p>TTControl (TTC32 / TTC2000)<br>STM32 · NXP LPC · Rexroth<br>EEPROM / FEE · sensores<br>Laboratório · JIGA · campo</p>
           </article>
           <article class="skill">
             <h3>Controle &amp; modelagem</h3>
-            <p>PID em malha fechada<br>Espaço de estados · LQR<br>Filtro de Kalman · Calibração<br>MATLAB / Simulink</p>
+            <p>PID em malha fechada<br>Espaço de estados · LQR<br>Filtro de Kalman<br>Calibração · MATLAB / Simulink</p>
           </article>
           <article class="skill">
-            <h3>Redes, IHMs &amp; CAD</h3>
-            <p>ISOBUS (VT / TC / PCS / SCS)<br>J1939 · CANopen · CAN<br>UART / USART · I2C · SPI<br>VT-Designer · Qt / QML · AutoCAD</p>
+            <h3>Redes, IHMs &amp; ISOBUS</h3>
+            <p>ISOBUS (VT / TC / PCS / SCS)<br>J1939 · CANopen · CAN<br>UART / USART · I2C · SPI<br>VT-Designer · Qt / QML</p>
           </article>
         </div>
         <div class="skills-extra">
           <span><b>Foco principal:</b> Firmware em C/C++ · Controle em malha fechada · ISOBUS · Automação de máquinas</span>
+          <span><b>Também já utilizei:</b> Python · SQL · AutoCAD (em outras frentes)</span>
           <span><b>Idiomas:</b> Português (nativo) · Inglês (profissional)</span>
           <span><b>Avaliações aprovadas no LinkedIn:</b> C · C++ · Git</span>
-          <span><b>IA no dia a dia:</b> Uso como apoio no desenvolvimento</span>
+          <span><b>IA no dia a dia:</b> uso como apoio no desenvolvimento</span>
         </div>
       </div>
     </section>
