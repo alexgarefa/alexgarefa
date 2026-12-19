@@ -8,7 +8,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 ## Identidade e posicionamento
 
 - **Nome completo:** Alex Sandro Garefa
-- **Localização:** Ribeirão Preto, SP, Brasil *(base atual, confirmada pelo usuário em 2026-12-18 — mais em Ribeirão Preto do que em São José do Rio Preto, SP)*
+- **Localização:** Ribeirão Preto, SP e São José do Rio Preto, SP, Brasil *(confirmado pelo usuário em 2026-12-18; atua entre as duas cidades, mais em Ribeirão Preto)*
 - **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
 - **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
 - **Identidade profissional (confirmada pelo usuário):**
