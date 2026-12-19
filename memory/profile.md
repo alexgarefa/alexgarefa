@@ -46,6 +46,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Frentes confirmadas pelo usuário (2026-12-18): **ISOBUS Sprayer**, **ISOBUS Multidoser**, **Framework**, **manutenção de software ISOBUS** e **migração da geração anterior de hardware (usada quando entrou) para a nova família de ECUs da TTControl**.
   - Uso intenso e ativo de ferramentas de **IA** no desenvolvimento e na construção de sistemas. *(Confirmado pelo usuário em 2026-12-18.)*
   - Testes e validação em laboratório e em campo; visitas para teste de produto e treinamento do Framework; levantamento de requisitos e suporte pós-entrega. *(Confirmado pelo usuário em 2026-12-18.)*
+  - **IoT e BLE** também fazem parte do trabalho na HYDAC. *(Confirmado pelo usuário em 2026-12-19: "poe na HYDAC ali em cima .. nao vejo problema".)*
 
 ### 2. Agres (atual Tecomec) — Embedded Software Engineer
 - **Período:** Fev 2021 – Dez 2023 · Tempo integral
