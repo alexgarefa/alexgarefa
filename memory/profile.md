@@ -55,7 +55,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Escopo público (LinkedIn):**
   - Firmware e manutenção de ECUs agrícolas (**STM32** e **NXP LPC**) em C/C++ com **FreeRTOS**.
   - Aplicações de pulverização e distribuição (parâmetros, alertas, sintonia PID e comunicação IHM via CAN/J1939).
-  - Firmware de validação para testes de fabricação de ECUs via **JIGA** (EEPROM I2C, ponte H SPI, oscilador externo, I/Os digitais/analógicas, CAN) com máquina de estados.
+  - Firmware da **jiga de testes de produção** (EEPROM I2C, ponte H SPI, oscilador externo, I/Os digitais/analógicas, CAN) com máquina de estados — roda na fábrica em lotes grandes para detectar falhas de hardware. *(Alex **não construiu a jiga física**; escreveu o firmware que roda nela. Confirmado pelo usuário em 2026-12-18.)*
   - Evolução de bibliotecas internas (estruturas de dados, utilitários matemáticos, HAL).
   - Apoio em funcionalidades **ISOBUS (ISO 11783)** e gerenciamento de subprojetos com **Git submodules**.
   - Utilizou ferramentas de **IA** por um período na reta final da passagem pela empresa. *(Confirmado pelo usuário em 2026-12-18.)*
@@ -118,6 +118,6 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **RTOS & plataformas:** FreeRTOS, Linux SoC, TTControl (`TTC32` / `TTC2000`), Rexroth (Bosch), STM32, NXP LPC, Arduino
 - **Protocolos & redes:** ISOBUS (`ISO 11783`, VT / TC / PCS / SCS), J1939, CAN, CANopen, UART/USART, I2C, SPI
 - **Controle & modelagem:** PID, espaço de estados / LQR, filtro de Kalman, calibração, máquinas de estados, MATLAB/Simulink
-- **GUI & engenharia:** VT-Designer, Qt Creator / Qt Quick QML, AutoCAD, HAL, EEPROM / FEE, validação em lab/campo/JIGA
+- **GUI & engenharia:** VT-Designer, Qt Creator / Qt Quick QML, AutoCAD, HAL, EEPROM / FEE, validação em lab/campo e firmware de jiga de testes de produção (não constrói a jiga física)
 - **IA aplicada:** uso ativo de ferramentas de IA no desenvolvimento e na construção de sistemas (iniciado no fim da Agres e aprofundado na HYDAC). *(Confirmado pelo usuário em 2026-12-18.)*
 - **Avaliações de competência aprovadas no LinkedIn:** C, C++, Git
