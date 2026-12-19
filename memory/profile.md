@@ -88,6 +88,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 - **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`).
 - **UFMG — Engenharia de Software Moderna:** curso de formação complementar realizado durante o período na Agres (`2021 – 2023`; *destaque importante, confirmado pelo usuário em 2026-12-18; ano exato não especificado*).
+- **Vector — Curso de J1939 e ISOBUS:** realizado durante o período na Agres/Tecomec (`2021 – 2023`; *confirmado pelo usuário em 2026-12-18; ano exato não especificado*).
 - **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`), incluindo **Iniciação à Robótica** dentro do próprio SENAI. *(Confirmado pelo usuário em 2026-12-18.)*
 - **PREPARA Cursos Profissionalizantes:** Montagem e Manutenção de Computadores.
 
