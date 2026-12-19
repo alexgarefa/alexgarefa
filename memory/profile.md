@@ -36,7 +36,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Protocolo proprietário de telemetria sobre CAN (baseado em `J1939`).
   - Interfaces gráficas e lógica orientada a eventos com **VT-Designer** (`ISOBUS VT Client`).
   - Lógica de controle para implementos agrícolas e sistemas multioperação; integração de ECUs distribuídas via CAN.
-  - Frentes confirmadas pelo usuário (2026-12-18): **ISOBUS Sprayer**, **ISOBUS Multidoser**, **Framework**, **manutenção de software ISOBUS** e **migração de hardware para a nova família de ECUs da TTControl**.
+  - Frentes confirmadas pelo usuário (2026-12-18): **ISOBUS Sprayer**, **ISOBUS Multidoser**, **Framework**, **manutenção de software ISOBUS** e **migração da geração anterior de hardware (usada quando entrou) para a nova família de ECUs da TTControl**.
   - Testes e validação em laboratório e em campo; levantamento de requisitos e suporte pós-entrega.
 
 ### 2. Agres — Embedded Software Engineer
