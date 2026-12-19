@@ -26,7 +26,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 ### 1. HYDAC Group — Embedded Software Engineer
 - **Período:** Jan 2024 – Atual · Tempo integral
-- **Local:** São Bernardo do Campo, SP · Remoto
+- **Local:** Indaiatuba / São Bernardo do Campo, SP · Remoto (com visitas presenciais para teste de produto e treinamento do Framework)
 - **Escopo público (LinkedIn):**
   - Desenvolvimento de firmware em C para módulos eletrônicos da **TTControl** (empresa do grupo HYDAC que produz o hardware — ECUs `TTC32` / `TTC2000` e nova família), com foco em sistemas **ISOBUS** e portabilidade de plataforma.
   - Bibliotecas reutilizáveis, camadas de abstração de hardware (HAL) e arquitetura modular.
@@ -38,11 +38,11 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Lógica de controle para implementos agrícolas e sistemas multioperação; integração de ECUs distribuídas via CAN.
   - Frentes confirmadas pelo usuário (2026-12-18): **ISOBUS Sprayer**, **ISOBUS Multidoser**, **Framework**, **manutenção de software ISOBUS** e **migração da geração anterior de hardware (usada quando entrou) para a nova família de ECUs da TTControl**.
   - Uso intenso e ativo de ferramentas de **IA** no desenvolvimento e na construção de sistemas. *(Confirmado pelo usuário em 2026-12-18.)*
-  - Testes e validação em laboratório e em campo; levantamento de requisitos e suporte pós-entrega.
+  - Testes e validação em laboratório e em campo; visitas para teste de produto e treinamento do Framework; levantamento de requisitos e suporte pós-entrega. *(Confirmado pelo usuário em 2026-12-18.)*
 
 ### 2. Agres (atual Tecomec) — Embedded Software Engineer
 - **Período:** Fev 2021 – Dez 2023 · Tempo integral
-- **Local:** Curitiba, PR · Híbrido
+- **Local:** Curitiba, PR · Maior parte remoto *(atualizado pelo usuário em 2026-12-18)*
 - **Nota:** a empresa passou a se chamar **Tecomec**. *(Confirmado pelo usuário em 2026-12-18.)*
 - **Escopo público (LinkedIn):**
   - Firmware e manutenção de ECUs agrícolas (**STM32** e **NXP LPC**) em C/C++ com **FreeRTOS**.
@@ -54,7 +54,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 ### 3. AGTech agrotecnologia — Embedded Software Engineer
 - **Período:** Nov 2018 – Fev 2021 · Tempo integral
-- **Local:** São José do Rio Preto, SP · Híbrido
+- **Local:** São José do Rio Preto, SP · Majoritário presencial *(atualizado pelo usuário em 2026-12-18)*
 - **Escopo público (LinkedIn):**
   - Firmware e software para ECUs **Rexroth** e IHMs baseadas em **STM32**, usando C e C++ com **Qt** em **Linux SoC**.
   - Controle em malha fechada (PID) de pressão, RPM e vazão, com rotinas de calibração.
