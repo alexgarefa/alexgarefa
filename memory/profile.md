@@ -79,7 +79,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 ### 7. SmartChild — startup
 - **Período:** Jan 2026 – Atual
 - **Papel:** Sócio fundador / frente técnica
-- **Status:** startup em fase inicial (**ainda sem produto lançado**). Contribuindo para decisões de arquitetura e estruturação técnica. *(Confirmado pelo usuário em 2026-12-18.)*
+- **Status:** startup em fase inicial (**ainda sem produto lançado**). Atuação na estruturação técnica dos produtos: **hardware, código, aplicativo e site**, além de decisões de arquitetura. *(Confirmado pelo usuário em 2026-12-18.)*
 
 ## Formação Acadêmica
 
