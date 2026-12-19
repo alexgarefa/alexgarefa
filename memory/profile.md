@@ -73,6 +73,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Jan 2017 – Dez 2018
 - **Local:** São José do Rio Preto, SP
 - **Escopo:**
+  - **Primeiro contato com firmware** *(confirmado pelo usuário em 2026-12-18)*.
   - Firmware para Arduino ATmega com geração automática de código via MATLAB/Simulink.
   - Controle de equilíbrio dinâmico em espaço de estados (LQR / filtro de Kalman).
   - Interface com sensores inerciais (acelerômetro e giroscópio) e ponte H para motores DC.
