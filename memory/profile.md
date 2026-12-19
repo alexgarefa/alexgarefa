@@ -28,7 +28,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Jan 2024 – Atual · Tempo integral
 - **Local:** São Bernardo do Campo, SP · Remoto
 - **Escopo público (LinkedIn):**
-  - Desenvolvimento de firmware em C para módulos eletrônicos **TTControl** (empresa do grupo HYDAC; `TTC32` / `TTC2000`), com foco em sistemas **ISOBUS** e portabilidade de plataforma.
+  - Desenvolvimento de firmware em C para módulos eletrônicos da **TTControl** (empresa do grupo HYDAC que produz o hardware — ECUs `TTC32` / `TTC2000` e nova família), com foco em sistemas **ISOBUS** e portabilidade de plataforma.
   - Bibliotecas reutilizáveis, camadas de abstração de hardware (HAL) e arquitetura modular.
   - Controle em malha fechada (PID) para atuadores (válvulas, ponte H, motores).
   - Aquisição e filtragem de sensores de pressão, vazão e temperatura.
