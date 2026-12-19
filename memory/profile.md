@@ -15,7 +15,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - **Foco / ofício (confirmado pelo usuário em 2026-12-18):** **firmware (C/C++)**, **controle em malha fechada**, **ISOBUS** e **automação de máquinas**. A passagem por várias áreas e tecnologias (elétrica, pesquisa, indústria, Qt, MATLAB etc.) é bagagem — **não** apresentar como domínio/expertise central.
   - Procura aplicar **boas práticas de Engenharia de Software Moderna** (UFMG) ao desenvolvimento embarcado: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas, versionamento com Git submodules e validação estruturada.
   - Perfil prático e mão na massa, com base técnica desde o SENAI (eletricista de manutenção e robótica) até pesquisa em controle e produtos reais de agro/indústria.
-  - Valores centrais: **lealdade, responsabilidade e compromisso** até a entrega (do laboratório ao campo).
+  - Valores centrais: **responsabilidade e compromisso** até a entrega (do laboratório ao campo). *(Pedido do usuário em 2026-12-18: não usar "lealdade" no site.)*
   - Uso de **IA** para construir sistemas — no desenvolvimento de firmware e também na estruturação de hardware, código, app e site na SmartChild. *(Confirmado pelo usuário em 2026-12-18: "hoje eu uso IA pra construir sistemas".)*
 - **Links oficiais:**
   - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
