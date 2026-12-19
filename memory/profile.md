@@ -8,7 +8,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 ## Identidade e posicionamento
 
 - **Nome completo:** Alex Sandro Garefa
-- **Localização:** São José do Rio Preto, SP, Brasil
+- **Localização:** Ribeirão Preto, SP, Brasil *(base atual, confirmada pelo usuário em 2026-12-18 — mais em Ribeirão Preto do que em São José do Rio Preto, SP)*
 - **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
 - **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
 - **Identidade profissional (confirmada pelo usuário):**
@@ -33,6 +33,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 ### 1. HYDAC Group — Embedded Software Engineer
 - **Período:** Jan 2024 – Atual · Tempo integral
 - **Local:** Indaiatuba / São Bernardo do Campo, SP · Remoto (com visitas presenciais para teste de produto e treinamento do Framework)
+- **Contexto TTControl × Rexroth (confirmado pelo usuário em 2026-12-18):** a **TTControl** (grupo HYDAC — a HYDAC fornece TTControl no Brasil) e a **Rexroth (Bosch Rexroth)** são fabricantes **concorrentes diretos** de ECUs programáveis. Alex trabalhou com ECUs **Rexroth** na AGTech e com **TTControl** na AGTech, na Agres e na HYDAC.
 - **Escopo público (LinkedIn):**
   - Desenvolvimento de firmware em C para módulos eletrônicos da **TTControl** (empresa do grupo HYDAC que produz o hardware — ECUs `TTC32` / `TTC2000` e nova família), com foco em sistemas **ISOBUS** e portabilidade de plataforma.
   - Bibliotecas reutilizáveis, camadas de abstração de hardware (HAL) e arquitetura modular.
@@ -50,6 +51,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Fev 2021 – Dez 2023 · Tempo integral
 - **Local:** Curitiba, PR · Maior parte remoto *(atualizado pelo usuário em 2026-12-18)*
 - **Nota:** a empresa passou a se chamar **Tecomec**. *(Confirmado pelo usuário em 2026-12-18.)*
+- **Nota:** TTControl também estava presente na Agres/Tecomec *(confirmado pelo usuário em 2026-12-18)*.
 - **Escopo público (LinkedIn):**
   - Firmware e manutenção de ECUs agrícolas (**STM32** e **NXP LPC**) em C/C++ com **FreeRTOS**.
   - Aplicações de pulverização e distribuição (parâmetros, alertas, sintonia PID e comunicação IHM via CAN/J1939).
@@ -62,7 +64,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Nov 2018 – Fev 2021 · Tempo integral
 - **Local:** São José do Rio Preto, SP · Majoritário presencial *(atualizado pelo usuário em 2026-12-18)*
 - **Escopo público (LinkedIn):**
-  - Firmware e software para ECUs **Rexroth** e IHMs baseadas em **STM32**, usando C e C++ com **Qt** em **Linux SoC**.
+  - Firmware e software para ECUs **Rexroth (Bosch Rexroth)** e **TTControl** e IHMs baseadas em **STM32**, usando C e C++ com **Qt** em **Linux SoC**.
   - Controle em malha fechada (PID) de pressão, RPM e vazão, com rotinas de calibração.
   - Mecanismos de segurança (desligamento e alertas) e automação sequencial / máquinas de estados.
   - Integração via CAN e USART; aquisição de sensores digitais/analógicos; drivers digitais e PWM para válvulas, motores, pistões e alarmes.
@@ -87,8 +89,9 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 ### 7. SmartChild — startup
 - **Período:** Jan 2026 – Atual
-- **Papel:** Sócio fundador / frente técnica
-- **Status:** startup em fase inicial (**ainda sem produto lançado**). Atuação na estruturação técnica dos produtos: **hardware, código, aplicativo e site**, além de decisões de arquitetura. *(Confirmado pelo usuário em 2026-12-18.)*
+- **Papel:** Sócio fundador / frente técnica (engenheiro responsável pela estruturação técnica dos produtos) — startup com 5 sócios
+- **Produtos:** focados em **segurança infantil e familiar**
+- **Status:** startup em fase inicial (**ainda sem produto lançado**). Atuação na estruturação técnica dos produtos: **hardware, código, aplicativo e site**, além de decisões de arquitetura. *(Confirmado pelo usuário em 2026-12-18: 5 sócios, foco em segurança infantil/familiar. **Tom:** o site destaca a frente técnica de Alex sem dizer "único técnico" nem comparar com os outros sócios — pedido do usuário.)*
 
 ## Formação Acadêmica
 
@@ -112,7 +115,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 ## Stack e Competências Técnicas
 
 - **Linguagens & build:** Embedded C, C++ (OOP), Python, CMake, Git (com submodules), SQL
-- **RTOS & plataformas:** FreeRTOS, Linux SoC, TTControl (`TTC32` / `TTC2000`), STM32, NXP LPC, Rexroth, Arduino
+- **RTOS & plataformas:** FreeRTOS, Linux SoC, TTControl (`TTC32` / `TTC2000`), Rexroth (Bosch), STM32, NXP LPC, Arduino
 - **Protocolos & redes:** ISOBUS (`ISO 11783`, VT / TC / PCS / SCS), J1939, CAN, CANopen, UART/USART, I2C, SPI
 - **Controle & modelagem:** PID, espaço de estados / LQR, filtro de Kalman, calibração, máquinas de estados, MATLAB/Simulink
 - **GUI & engenharia:** VT-Designer, Qt Creator / Qt Quick QML, AutoCAD, HAL, EEPROM / FEE, validação em lab/campo/JIGA
