@@ -16,7 +16,7 @@ Regras e contexto deste repositório, compartilhados entre **Antigravity** e **C
 3. **Privacidade e segurança:** nunca commitar tokens, credenciais, arquivos `.env`, históricos locais do Codex (`~/.codex/`) ou informações internas/confidenciais da HYDAC.
 4. **Fidelidade factual:** nunca inventar cargos, datas, certificados, métricas, projetos ou publicações. Toda informação profissional deve vir de fonte confirmada (registrada em `memory/profile.md` ou fornecida diretamente pelo usuário).
 5. **Idioma:** código/nomes de pastas e mensagens de commit podem ser em inglês (Conventional Commits) ou `pt-BR`; textos do site e documentação do repo em `pt-BR`.
-6. **Posicionamento sem inflar domínio:** o ofício do Alex é **firmware (C/C++), controle em malha fechada, ISOBUS e automação de máquinas**. A passagem por outras áreas (elétrica, pesquisa, indústria, Qt, MATLAB etc.) entra como bagagem prática — não como expertise central.
+6. **Posicionamento sem inflar domínio:** o foco do Alex é **firmware (C/C++), controle em malha fechada, ISOBUS e automação de máquinas**. A passagem por outras áreas (elétrica, pesquisa, indústria, Qt, MATLAB etc.) entra como bagagem prática — não como expertise central.
 
 ## Padrão visual atual
 

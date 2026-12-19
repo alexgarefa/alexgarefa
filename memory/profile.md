@@ -12,7 +12,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
 - **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
 - **Identidade profissional (confirmada pelo usuário):**
-  - **Foco / ofício (confirmado pelo usuário em 2026-12-18):** **firmware (C/C++)**, **controle em malha fechada**, **ISOBUS** e **automação de máquinas**. A passagem por várias áreas e tecnologias (elétrica, pesquisa, indústria, Qt, MATLAB etc.) é bagagem — **não** apresentar como domínio/expertise central.
+  - **Foco (confirmado pelo usuário em 2026-12-18):** **firmware (C/C++)**, **controle em malha fechada**, **ISOBUS** e **automação de máquinas**. A passagem por várias áreas e tecnologias (elétrica, pesquisa, indústria, Qt, MATLAB etc.) é bagagem — **não** apresentar como domínio/expertise central.
   - Procura aplicar **boas práticas de Engenharia de Software Moderna** (UFMG) ao desenvolvimento embarcado: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas, versionamento com Git submodules e validação estruturada.
   - Perfil prático e mão na massa, com base técnica desde o SENAI (eletricista de manutenção e robótica) até pesquisa em controle e produtos reais de agro/indústria.
   - Valores centrais: **responsabilidade e compromisso** até a entrega (do laboratório ao campo). *(Pedido do usuário em 2026-12-18: não usar "lealdade" no site.)*
