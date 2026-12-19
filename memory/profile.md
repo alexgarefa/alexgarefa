@@ -37,6 +37,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Interfaces gráficas e lógica orientada a eventos com **VT-Designer** (`ISOBUS VT Client`).
   - Lógica de controle para implementos agrícolas e sistemas multioperação; integração de ECUs distribuídas via CAN.
   - Frentes confirmadas pelo usuário (2026-12-18): **ISOBUS Sprayer**, **ISOBUS Multidoser**, **Framework**, **manutenção de software ISOBUS** e **migração da geração anterior de hardware (usada quando entrou) para a nova família de ECUs da TTControl**.
+  - Uso intenso e ativo de ferramentas de **IA** no desenvolvimento e na construção de sistemas. *(Confirmado pelo usuário em 2026-12-18.)*
   - Testes e validação em laboratório e em campo; levantamento de requisitos e suporte pós-entrega.
 
 ### 2. Agres — Embedded Software Engineer
@@ -48,6 +49,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Firmware de validação para testes de fabricação de ECUs via **JIGA** (EEPROM I2C, ponte H SPI, oscilador externo, I/Os digitais/analógicas, CAN) com máquina de estados.
   - Evolução de bibliotecas internas (estruturas de dados, utilitários matemáticos, HAL).
   - Apoio em funcionalidades **ISOBUS (ISO 11783)** e gerenciamento de subprojetos com **Git submodules**.
+  - Utilizou ferramentas de **IA** por um período na reta final da passagem pela empresa. *(Confirmado pelo usuário em 2026-12-18.)*
 
 ### 3. AGTech agrotecnologia — Embedded Software Engineer
 - **Período:** Nov 2018 – Fev 2021 · Tempo integral
@@ -106,4 +108,5 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Protocolos & redes:** ISOBUS (`ISO 11783`, VT / TC / PCS / SCS), J1939, CAN, CANopen, UART/USART, I2C, SPI
 - **Controle & modelagem:** PID, espaço de estados / LQR, filtro de Kalman, calibração, máquinas de estados, MATLAB/Simulink
 - **GUI & engenharia:** VT-Designer, Qt Creator / Qt Quick QML, AutoCAD, HAL, EEPROM / FEE, validação em lab/campo/JIGA
+- **IA aplicada:** uso ativo de ferramentas de IA no desenvolvimento e na construção de sistemas (iniciado no fim da Agres e aprofundado na HYDAC). *(Confirmado pelo usuário em 2026-12-18.)*
 - **Avaliações de competência aprovadas no LinkedIn:** C, C++, Git
