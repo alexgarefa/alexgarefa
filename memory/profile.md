@@ -5,12 +5,17 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 > Regra: nunca adicionar aqui informações confidenciais da HYDAC, credenciais, ou dados ainda não confirmados.
 
-## Identidade
+## Identidade e posicionamento
 
 - **Nome completo:** Alex Sandro Garefa
 - **Localização:** São José do Rio Preto, SP, Brasil
 - **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
 - **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
+- **Identidade profissional (confirmada pelo usuário):**
+  - Aplica **boas práticas de Engenharia de Software Moderna** (UFMG) ao desenvolvimento embarcado: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas, versionamento com Git submodules e validação estruturada.
+  - Perfil prático e mão na massa, com base técnica desde o SENAI (eletricista de manutenção e robótica) até pesquisa em controle e produtos reais de agro/indústria.
+  - Valores centrais: **lealdade, responsabilidade e compromisso** até a entrega (do laboratório ao campo).
+  - Uso ativo de **IA** na construção de sistemas modernos (além de firmware e controle, também estruturando hardware, código, app e site na startup SmartChild).
 - **Links oficiais:**
   - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
   - GitHub: `https://github.com/alexgarefa`

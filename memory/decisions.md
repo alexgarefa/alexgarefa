@@ -9,6 +9,7 @@ Registro vivo das decisões tomadas neste projeto.
 - **2026-12-18 — Isolamento para Cloudflare Pages:** `index.html` movido para `public/index.html` para que apenas `public/` seja publicado (Build output directory: `public`), evitando expor `AGENTS.md`, `memory/` e `.agents/` pela URL pública.
 - **2026-12-18 — Estrutura multi-agente:** `AGENTS.md` + `memory/` + `.agents/skills/` para funcionar tanto no Antigravity quanto no Codex.
 - **2026-12-18 — Perfil LinkedIn consolidado:** trajetória, formação, experiências e competências extraídas do LinkedIn autenticado (`alex-garefa`) e salvas em `memory/profile.md`.
+- **2026-12-18 — Identidade e tom do site:** o portfólio deve transparecer a identidade real do Alex — **boas práticas de Engenharia de Software Moderna aplicadas ao embarcado**, origem prática (SENAI → pesquisa → agro/indústria → startup), responsabilidade até a entrega (lab/JIGA/campo) e uso ativo de IA para construir sistemas. Visual mantém paleta verde/creme/limão com motivo técnico sutil de controle/sinais no Hero.
 - **2026-12-18 — Confirmações do usuário:**
   - **SmartChild:** entrada em jan/2026 como cofundador/frente técnica; startup ainda sem produto lançado.
   - **UFMG — Engenharia de Software Moderna:** manter com destaque (instituição confirmada: UFMG).

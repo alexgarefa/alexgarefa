@@ -183,6 +183,41 @@
       color: var(--green);
     }
 
+    .hero-visual {
+      position: absolute;
+      right: -40px;
+      top: 90px;
+      width: 560px;
+      height: 440px;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+
+    .hero-pillars {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 220px));
+      gap: 28px;
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #ffffff22;
+    }
+
+    .hero-pillar b {
+      display: block;
+      font-size: 13px;
+      color: var(--white);
+      letter-spacing: -0.01em;
+    }
+
+    .hero-pillar span {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      color: #a4b1a9;
+    }
+
     .hero-note {
       position: absolute;
       right: 0;
@@ -499,6 +534,12 @@
         padding: 136px 0 72px;
       }
 
+      .hero-visual { display: none; }
+      .hero-pillars {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 40px;
+      }
       .hero-note { display: none; }
 
       section { padding: 72px 0; }
@@ -549,13 +590,35 @@
   <main>
     <section class="hero" id="inicio">
       <div class="wrap">
+        <svg class="hero-visual" viewBox="0 0 560 440" fill="none" aria-hidden="true">
+          <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+            <path d="M0 80 H560 M0 160 H560 M0 240 H560 M0 320 H560"/>
+            <path d="M80 0 V440 M160 0 V440 M240 0 V440 M320 0 V440 M400 0 V440 M480 0 V440"/>
+          </g>
+          <path d="M20 340 L100 340 L100 170 L520 170" stroke="#c8f169" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="5 5"/>
+          <path d="M20 340 C90 340 112 290 132 215 C148 155 162 128 188 134 C214 140 232 184 260 180 C292 175 312 164 348 168 C392 173 438 170 520 170" stroke="#c8f169" stroke-opacity="0.48" stroke-width="2" stroke-linecap="round"/>
+          <g stroke="#c8f169" stroke-opacity="0.22" stroke-width="1">
+            <path d="M120 385 H470"/>
+            <path d="M180 385 V365 M300 385 V365 M420 385 V365"/>
+          </g>
+          <circle cx="188" cy="134" r="4" fill="#c8f169" fill-opacity="0.7"/>
+          <circle cx="260" cy="180" r="3.5" fill="#c8f169" fill-opacity="0.45"/>
+          <circle cx="180" cy="365" r="3" fill="#c8f169" fill-opacity="0.35"/>
+          <circle cx="300" cy="365" r="3" fill="#c8f169" fill-opacity="0.35"/>
+          <circle cx="420" cy="365" r="3" fill="#c8f169" fill-opacity="0.35"/>
+        </svg>
         <div class="hero-content">
-          <div class="eyebrow">Firmware · Controle · Sistemas embarcados</div>
+          <div class="eyebrow">Embedded C/C++ · Engenharia de Software Moderna · Controle</div>
           <h1>Alex Sandro<br><em>Garefa.</em></h1>
-          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da startup SmartChild. Desde 2016 desenvolvo firmware, bibliotecas e sistemas de controle para máquinas agrícolas e industriais.</p>
+          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da startup SmartChild. Uno boas práticas de engenharia de software moderna, controle em malha fechada e IA aplicada para construir sistemas robustos — da bancada ao campo.</p>
           <div class="actions">
             <a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a>
             <a class="btn outline" href="#contato">Entre em contato</a>
+          </div>
+          <div class="hero-pillars">
+            <div class="hero-pillar"><b>Desde 2016</b><span>Firmware em sistemas embarcados</span></div>
+            <div class="hero-pillar"><b>Software moderno</b><span>Arquitetura modular e portável</span></div>
+            <div class="hero-pillar"><b>Lab ao campo</b><span>Validação e entrega real</span></div>
           </div>
         </div>
         <div class="hero-note">ISOBUS · J1939 · CANopen · TTControl · C/C++</div>
@@ -567,19 +630,20 @@
         <div class="section-head">
           <div class="kicker">01 / Sobre mim</div>
           <div>
-            <h2>Engenharia com responsabilidade até a entrega.</h2>
-            <p>Desenvolvo software embarcado e soluções de controle para sistemas que precisam ser claros, robustos e confiáveis em campo.</p>
+            <h2>Boas práticas de software aplicadas ao hardware real.</h2>
+            <p>Engenharia com responsabilidade até a entrega — sistemas claros, robustos e feitos para funcionar em campo.</p>
           </div>
         </div>
         <div class="about-grid">
           <div class="about-copy">
-            <p>Meu trabalho atravessa a aplicação e o hardware: desenho a arquitetura do software, construo bibliotecas reutilizáveis, integro sensores e redes e acompanho a lógica até o comportamento real da máquina.</p>
-            <p>Atuo com validação em laboratório, testes de fabricação (JIGA) e acompanhamento em campo, além de levantamento de requisitos e suporte técnico junto a clientes e equipes de aplicação.</p>
+            <p>Comecei na base — aprendendo elétrica de manutenção e robótica no SENAI — passei por projetos elétricos e pesquisa em controle, e levei essa visão prática para o software embarcado em máquinas agrícolas e industriais.</p>
+            <p>Aplico boas práticas de engenharia de software moderna no firmware: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas e versionamento organizado. Acompanho o código até o comportamento real da máquina, com validação em laboratório, JIGA de produção e campo.</p>
           </div>
           <div class="focus-list">
             <div class="focus-item"><b>Como trabalho</b><span>Lealdade, responsabilidade e compromisso</span></div>
-            <div class="focus-item"><b>Especialidade</b><span>Firmware em C/C++, controle e integração</span></div>
-            <div class="focus-item"><b>Aplicação</b><span>Máquinas agrícolas e sistemas industriais</span></div>
+            <div class="focus-item"><b>Método</b><span>Engenharia de software moderna no embarcado</span></div>
+            <div class="focus-item"><b>Construção</b><span>Código claro, modular, testável e portável</span></div>
+            <div class="focus-item"><b>Evolução</b><span>IA aplicada à construção de sistemas</span></div>
             <div class="focus-item"><b>Base</b><span>São José do Rio Preto, SP · Remoto</span></div>
             <div class="focus-item"><b>Idiomas</b><span>Português (nativo) · Inglês (profissional)</span></div>
           </div>
@@ -599,8 +663,8 @@
         <div class="cards">
           <article class="card">
             <div class="num">01</div>
-            <h3>Firmware, HAL &amp; sensores</h3>
-            <p>Desenvolvimento em C/C++ de bibliotecas reutilizáveis, camadas HAL, filtragem de sensores (pressão, vazão, temperatura), memória retentiva e portabilidade entre plataformas.</p>
+            <h3>Firmware, arquitetura &amp; HAL</h3>
+            <p>Desenvolvimento em C/C++ com boas práticas de engenharia de software moderna: arquitetura modular, bibliotecas reutilizáveis, HAL, sensores, memória retentiva e portabilidade entre plataformas.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">C / C++</span>
