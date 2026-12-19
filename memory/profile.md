@@ -85,8 +85,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 - **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`).
 - **UFMG — Engenharia de Software Moderna:** curso de formação complementar *(destaque importante, confirmado pelo usuário em 2026-12-18; ano não informado)*.
-- **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`).
-- **SENAI - Antonio Devisate:** Curso de Iniciação à Robótica.
+- **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`), incluindo **Iniciação à Robótica** dentro do próprio SENAI. *(Confirmado pelo usuário em 2026-12-18.)*
 - **PREPARA Cursos Profissionalizantes:** Montagem e Manutenção de Computadores.
 
 ### Decisões de exclusão
