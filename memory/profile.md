@@ -82,7 +82,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Escopo:** projetos elétricos, lógica e telefonia, diagramas e SPDA (AutoCAD).
 
 ### 6. Experiências anteriores
-- **GENESYS Informática** — Técnico de TI (Ago 2013 – Ago 2014, Monte Aprazível, SP).
+- **GENESYS Informática** — Técnico de TI (Ago 2013 – Ago 2014, Monte Aprazível, SP): cerca de um ano de **manutenção de computadores**, entre o SENAI e os projetos elétricos (confirmado pelo usuário em 2026-12-18).
 - **AGAVIC** — Aprendiz SENAI, Eletricista de Manutenção (Jan 2010 – Dez 2011).
 
 ### 7. SmartChild — startup
