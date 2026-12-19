@@ -90,9 +90,9 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 ### 7. SmartChild — startup
 - **Período:** Jan 2026 – Atual
-- **Papel:** Sócio fundador / frente técnica (engenheiro responsável pela estruturação técnica dos produtos) — startup com 5 sócios
+- **Papel:** Sócio fundador — startup com 5 sócios (sem cargo formal; o que faz é a parte técnica dos produtos)
 - **Produtos:** focados em **segurança infantil e familiar**
-- **Status:** startup em fase inicial (**ainda sem produto lançado**). Atuação na estruturação técnica dos produtos: **hardware, código, aplicativo e site**, além de decisões de arquitetura. *(Confirmado pelo usuário em 2026-12-18: 5 sócios, foco em segurança infantil/familiar. **Tom:** o site destaca a frente técnica de Alex sem dizer "único técnico" nem comparar com os outros sócios — pedido do usuário.)*
+- **Status:** startup em fase inicial (**ainda sem produto lançado**). Na prática, cuida da parte técnica dos produtos: **hardware, código, aplicativo e site**, além de decisões de arquitetura. *(Confirmado pelo usuário em 2026-12-18: 5 sócios, foco em segurança infantil/familiar. **Tom:** destacar o que Alex faz na parte técnica sem dizer "único técnico" nem comparar com os outros sócios; e não tratar "frente técnica" como função/cargo formal, já que é uma startup — pedido do usuário em 2026-12-19: "nao sei se faz sentido falar de função se é uma startup".)*
 
 ## Formação Acadêmica
 
