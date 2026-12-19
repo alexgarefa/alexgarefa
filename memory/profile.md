@@ -40,9 +40,10 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Uso intenso e ativo de ferramentas de **IA** no desenvolvimento e na construção de sistemas. *(Confirmado pelo usuário em 2026-12-18.)*
   - Testes e validação em laboratório e em campo; levantamento de requisitos e suporte pós-entrega.
 
-### 2. Agres — Embedded Software Engineer
+### 2. Agres (atual Tecomec) — Embedded Software Engineer
 - **Período:** Fev 2021 – Dez 2023 · Tempo integral
 - **Local:** Curitiba, PR · Híbrido
+- **Nota:** a empresa passou a se chamar **Tecomec**. *(Confirmado pelo usuário em 2026-12-18.)*
 - **Escopo público (LinkedIn):**
   - Firmware e manutenção de ECUs agrícolas (**STM32** e **NXP LPC**) em C/C++ com **FreeRTOS**.
   - Aplicações de pulverização e distribuição (parâmetros, alertas, sintonia PID e comunicação IHM via CAN/J1939).
