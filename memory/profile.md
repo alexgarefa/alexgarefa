@@ -18,7 +18,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Valores centrais: **responsabilidade e compromisso** até a entrega (do laboratório ao campo). *(Pedido do usuário em 2026-12-18: não usar "lealdade" no site.)*
   - **Gosto por trabalhar com software modular** *(confirmado pelo usuário em 2026-12-19: "GOSTO DE TRABALHA COM SOFTWARE MODULAR")* — preferência pessoal refletida no Sobre.
   - **Trajetória de aprendizado (confirmada pelo usuário em 2026-12-19):** aprendeu **controle** no laboratório de robótica (LER); **primeiro contato com automação agrícola, eletrônica e IHMs** na AGTech; aprendeu mais sobre **construção de firmware e software** e aprendeu **ISOBUS** na Agres; na HYDAC aprofundou **ISOBUS** e aprendeu **CANopen**.
-  - Uso de **IA** para construir sistemas — no desenvolvimento de firmware e também na estruturação de hardware, firmware com IoT e BLE, aplicativo e site na SmartChild. *(Confirmado pelo usuário em 2026-12-18: "hoje eu uso IA pra construir sistemas".)*
+  - Uso de **IA** para construir sistemas — no desenvolvimento de firmware e também na estruturação de hardware, firmware com IoT, BLE e beacon, aplicativo e site na SmartChild. *(Confirmado pelo usuário em 2026-12-18: "hoje eu uso IA pra construir sistemas".)*
 - **Links oficiais:**
   - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
   - GitHub: `https://github.com/alexgarefa`
@@ -97,7 +97,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Jan 2026 – Atual
 - **Papel:** um dos sócios fundadores — startup com 5 sócios, sem cargo formal; na prática, cuida da parte técnica dos produtos
 - **Produtos:** focados em **segurança infantil e familiar**
-- **Status:** startup em fase inicial (**ainda sem produto lançado**). Na prática, cuida da parte técnica dos produtos: **hardware, firmware com IoT e BLE, aplicativo e site**, além de decisões de arquitetura. *(IoT e BLE confirmados pelo usuário em 2026-12-19: "o trabalho na [SmartChild] envolve IoT, BLE".)* *(Confirmado pelo usuário em 2026-12-18: 5 sócios, foco em segurança infantil/familiar. **Tom:** destacar o que Alex faz na parte técnica sem dizer "único técnico" nem comparar com os outros sócios. Em 2026-12-19 o usuário questionou falar de "função" e depois de "sócio fundador" já que ainda é uma startup — o site passou a usar "ajudo a construir a SmartChild" / "Startup em estruturação" e descrição do trabalho técnico, sem título de cargo.)*
+- **Status:** startup em fase inicial (**ainda sem produto lançado**). Na prática, cuida da parte técnica dos produtos: **hardware, firmware com IoT, BLE e beacon, aplicativo e site**, além de decisões de arquitetura. *(IoT, BLE e beacon confirmados pelo usuário em 2026-12-19: "o trabalho na [SmartChild] envolve IoT, BLE" e "tambem trabalho com BEACON, BLE, IOT (Smart Child)".)* *(Confirmado pelo usuário em 2026-12-18: 5 sócios, foco em segurança infantil/familiar. **Tom:** destacar o que Alex faz na parte técnica sem dizer "único técnico" nem comparar com os outros sócios. Em 2026-12-19 o usuário questionou falar de "função" e depois de "sócio fundador" já que ainda é uma startup — o site passou a usar "ajudo a construir a SmartChild" / "Startup em estruturação" e descrição do trabalho técnico, sem título de cargo.)*
 
 ## Formação Acadêmica
 

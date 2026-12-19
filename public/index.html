@@ -164,6 +164,11 @@
 
     nav a:hover { color: var(--green); }
 
+    .lang-switch { display: inline-flex; align-items: center; gap: 10px; margin-left: 10px; padding-left: 18px; border-left: 1px solid #ffffff30; }
+    .lang-btn { appearance: none; border: 0; background: transparent; padding: 0; font: inherit; font-size: 12px; color: #d0d8d3; cursor: pointer; letter-spacing: 0.04em; transition: color 0.15s ease; }
+    .lang-btn:hover { color: var(--green); }
+    .lang-btn.active { color: var(--green); font-weight: 600; }
+
     /* Hero */
     .hero {
       background: var(--deep);
@@ -635,8 +640,9 @@
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, 600px); }
       .nav { height: 68px; }
-      nav { gap: 14px; }
+      nav { gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
       nav a { font-size: 12px; }
+      .lang-switch { margin-left: 2px; padding-left: 10px; gap: 8px; }
       .nav .hide-mobile { display: none; }
 
       .hero {
@@ -701,17 +707,22 @@
   </style>
 </head>
 <body>
-  <a class="skip" href="#sobre">Pular para o conteúdo</a>
+  <a class="skip" href="#sobre" data-i18n="skip">Pular para o conteúdo</a>
   <header>
     <div class="wrap nav">
-      <a class="logo" href="#inicio" aria-label="Alex, início">alex<span>.</span></a>
-      <nav aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#atuacao">Atuação</a>
-        <a href="#trajetoria">Trajetória</a>
-        <a class="hide-mobile" href="#projetos">Projetos</a>
-        <a class="hide-mobile" href="#competencias">Competências</a>
-        <a href="#contato">Contato</a>
+      <a class="logo" href="#inicio" aria-label="Alex, início" data-i18n-aria="logo_aria">alex<span>.</span></a>
+      <nav aria-label="Navegação principal" data-i18n-aria="nav_aria">
+        <a href="#sobre" data-i18n="nav_about">Sobre</a>
+        <a href="#atuacao" data-i18n="nav_work">Atuação</a>
+        <a href="#trajetoria" data-i18n="nav_exp">Trajetória</a>
+        <a class="hide-mobile" href="#projetos" data-i18n="nav_projects">Projetos</a>
+        <a class="hide-mobile" href="#competencias" data-i18n="nav_skills">Competências</a>
+        <a href="#contato" data-i18n="nav_contact">Contato</a>
+        <div class="lang-switch" aria-label="Idioma" data-i18n-aria="lang_aria">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -737,17 +748,17 @@
           <circle cx="420" cy="365" r="3" fill="#c8f169" fill-opacity="0.35"/>
         </svg>
         <div class="hero-content">
-          <div class="eyebrow">Embedded C/C++ · Controle · ISOBUS · Automação de máquinas</div>
+          <div class="eyebrow" data-i18n="hero_eyebrow">Embedded C/C++ · Controle · ISOBUS · Automação de máquinas</div>
           <h1>Alex Sandro<br><em>Garefa.</em></h1>
-          <p>Engenheiro de software embarcado na HYDAC; ajudo a construir a SmartChild, startup de segurança infantil e familiar. Trabalho com firmware em C/C++, controle em malha fechada e ISOBUS para máquinas agrícolas e industriais — do sensor ao atuador, do laboratório ao campo.</p>
+          <p data-i18n="hero_p">Engenheiro de software embarcado na HYDAC; ajudo a construir a SmartChild, startup de segurança infantil e familiar. Trabalho com firmware em C/C++, controle em malha fechada e ISOBUS para máquinas agrícolas e industriais — do sensor ao atuador, do laboratório ao campo.</p>
           <div class="actions">
-            <a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a>
-            <a class="btn outline" href="#contato">Entre em contato</a>
+            <a class="btn primary" href="#projetos"><span data-i18n="hero_cta_work">Conheça meu trabalho</span> <span>↘</span></a>
+            <a class="btn outline" href="#contato" data-i18n="hero_cta_contact">Entre em contato</a>
           </div>
           <div class="hero-pillars">
-            <div class="hero-pillar"><b>Desde 2016</b><span>Firmware em sistemas embarcados</span></div>
-            <div class="hero-pillar"><b>Atuação</b><span>Máquinas agrícolas e industriais</span></div>
-            <div class="hero-pillar"><b>Lab ao campo</b><span>Validação e entrega real</span></div>
+            <div class="hero-pillar"><b data-i18n="p1t">Desde 2016</b><span data-i18n="p1s">Firmware em sistemas embarcados</span></div>
+            <div class="hero-pillar"><b data-i18n="p2t">Atuação</b><span data-i18n="p2s">Máquinas agrícolas e industriais</span></div>
+            <div class="hero-pillar"><b data-i18n="p3t">Lab ao campo</b><span data-i18n="p3s">Validação e entrega real</span></div>
           </div>
         </div>
         <figure class="hero-photo">
@@ -760,23 +771,23 @@
     <section id="sobre">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">01 / Sobre mim</div>
+          <div class="kicker" data-i18n="about_k">01 / Sobre mim</div>
           <div>
-            <h2>Olho para a máquina inteira — não só para o código.</h2>
-            <p>Firmware em C/C++ para ECUs de máquinas agrícolas e industriais — do controle PID ao ISOBUS.</p>
+            <h2 data-i18n="about_h">Olho para a máquina inteira — não só para o código.</h2>
+            <p data-i18n="about_sub">Firmware em C/C++ para ECUs de máquinas agrícolas e industriais — do controle PID ao ISOBUS.</p>
           </div>
         </div>
         <div class="about-grid">
           <div class="about-copy">
-            <p>Comecei no SENAI, entre elétrica de manutenção e robótica. Depois vieram manutenção de computadores e projetos elétricos. No laboratório de robótica tive meu primeiro contato com firmware e aprendi controle — foi ali que essas partes se encontraram.</p>
-            <p>Meu primeiro contato com automação agrícola, eletrônica e IHMs foi na AGTech. Na Agres, aprendi mais sobre construção de firmware e software, além de ISOBUS. Na HYDAC, aprofundei ISOBUS e aprendi CANopen. Hoje trabalho com controle PID, sensores e telemetria CAN/J1939, e quero seguir com CANopen, um nicho específico.</p>
-            <p>Também ajudo a construir a SmartChild, startup de segurança infantil e familiar — cuido da parte técnica dos produtos: hardware, firmware com IoT e BLE, aplicativo e site. Uso IA no dia a dia para construir sistemas e gosto de software modular, legível e fácil de manter.</p>
+            <p data-i18n="about_p1">Comecei no SENAI, entre elétrica de manutenção e robótica. Depois vieram manutenção de computadores e projetos elétricos. No laboratório de robótica tive meu primeiro contato com firmware e aprendi controle — foi ali que essas partes se encontraram.</p>
+            <p data-i18n="about_p2">Depois vieram a automação agrícola, a eletrônica e as IHMs. Com o tempo, aprendi mais sobre construção de firmware e software, ISOBUS e CANopen. Hoje trabalho com controle PID, sensores e telemetria CAN/J1939.</p>
+            <p data-i18n="about_p3">Também ajudo a construir a SmartChild, startup de segurança infantil e familiar — cuido da parte técnica dos produtos: hardware, firmware com IoT, BLE e beacon, aplicativo e site. Uso IA no dia a dia para construir sistemas e gosto de software modular, legível e fácil de manter.</p>
           </div>
           <div class="focus-list">
-            <div class="focus-item"><b>O que valorizo</b><span>Responsabilidade e compromisso</span></div>
-            <div class="focus-item"><b>Como trabalho</b><span>Do hardware ao campo, com método</span></div>
-            <div class="focus-item"><b>Localização</b><span>Ribeirão Preto, SP · São José do Rio Preto, SP</span></div>
-            <div class="focus-item"><b>Idiomas</b><span>Português (nativo) · Inglês (profissional)</span></div>
+            <div class="focus-item"><b data-i18n="av1l">O que valorizo</b><span data-i18n="av1v">Responsabilidade e compromisso</span></div>
+            <div class="focus-item"><b data-i18n="av2l">Como trabalho</b><span data-i18n="av2v">Do hardware ao campo, com método</span></div>
+            <div class="focus-item"><b data-i18n="av3l">Localização</b><span data-i18n="av3v">Ribeirão Preto, SP · <span data-i18n="pl_sjrp"><span data-i18n="pl_sjrp2">São José do Rio Preto, SP</span></span></span></div>
+            <div class="focus-item"><b data-i18n="av4l">Idiomas</b><span data-i18n="av4v">Português (nativo) · Inglês (profissional) · Espanhol (básico)</span></div>
           </div>
         </div>
       </div>
@@ -785,17 +796,17 @@
     <section class="dark" id="atuacao">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">02 / Atuação técnica</div>
+          <div class="kicker" data-i18n="work_k">02 / Atuação técnica</div>
           <div>
-            <h2>Três frentes do mesmo trabalho.</h2>
-            <p>Firmware, controle e integração entre ECUs.</p>
+            <h2 data-i18n="work_h">Três frentes do mesmo trabalho.</h2>
+            <p data-i18n="work_sub">Firmware, controle e integração entre ECUs.</p>
           </div>
         </div>
         <div class="cards">
           <article class="card">
             <div class="num">01</div>
-            <h3>Firmware, arquitetura &amp; HAL</h3>
-            <p>Firmware em C/C++ com arquitetura modular, HAL, bibliotecas reutilizáveis, sensores, memória retentiva e portabilidade entre plataformas.</p>
+            <h3 data-i18n="w1t">Firmware, arquitetura &amp; HAL</h3>
+            <p data-i18n="w1p">Firmware em C/C++ com arquitetura modular, HAL, bibliotecas reutilizáveis, sensores, memória retentiva e portabilidade entre plataformas.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">C / C++</span>
@@ -807,8 +818,8 @@
           </article>
           <article class="card">
             <div class="num">02</div>
-            <h3>Controle &amp; automação</h3>
-            <p>Controle PID para válvulas, motores e ponte H, calibração e rotinas de segurança. Firmware de teste para a jiga de produção, com validação em laboratório e campo.</p>
+            <h3 data-i18n="w2t">Controle &amp; automação</h3>
+            <p data-i18n="w2p">Controle PID para válvulas, motores e ponte H, calibração e rotinas de segurança. Firmware de teste para a jiga de produção, com validação em laboratório e campo.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">PID</span>
@@ -820,8 +831,8 @@
           </article>
           <article class="card">
             <div class="num">03</div>
-            <h3>Redes, IHMs &amp; integração</h3>
-            <p>Integração e diagnóstico entre ECUs via ISOBUS, J1939 e CAN, com telemetria e IHMs embarcadas em VT-Designer e Qt.</p>
+            <h3 data-i18n="w3t">Redes, IHMs &amp; integração</h3>
+            <p data-i18n="w3p">Integração e diagnóstico entre ECUs via ISOBUS, J1939 e CAN, com telemetria e IHMs embarcadas em VT-Designer e Qt.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">ISOBUS</span>
@@ -838,122 +849,122 @@
     <section id="trajetoria">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">03 / Experiência &amp; formação</div>
+          <div class="kicker" data-i18n="exp_k">03 / Experiência &amp; formação</div>
           <div>
-            <h2>Do SENAI ao firmware de máquina.</h2>
-            <p>Experiências, formação e o que aprendi em cada uma.</p>
+            <h2 data-i18n="exp_h">Do SENAI ao firmware de máquina.</h2>
+            <p data-i18n="exp_sub">Experiências, formação e o que aprendi em cada uma.</p>
           </div>
         </div>
 
         <div class="timeline">
           <article class="timeline-item">
             <div class="timeline-period">
-              Jan 2024 — Atual
-              <span class="timeline-place">Indaiatuba / São Bernardo do Campo, SP · Remoto</span>
+              <span data-i18n="d_now">Jan 2024 — Atual</span>
+              <span class="timeline-place"><span data-i18n="pl_hydac">Indaiatuba / São Bernardo do Campo, SP · Remoto</span></span>
             </div>
             <div class="timeline-body">
               <h3>HYDAC Group</h3>
               <div class="timeline-role">Embedded Software Engineer</div>
-              <p>Firmware em C para os módulos TTControl (TTC32 / TTC2000; empresa do grupo), em ISOBUS Sprayer, ISOBUS Multidoser, Framework, manutenção de software ISOBUS e migração para a nova família de ECUs — aqui aprofundei ISOBUS e aprendi CANopen. No dia a dia: arquitetura modular e HAL, controle PID, sensores, EEPROM/FEE, telemetria CAN/J1939, IoT e BLE, VT-Designer, validação em laboratório e campo, visitas de teste de produto e uso ativo de IA para construir sistemas.</p>
+              <p data-i18n="e_hydac">Firmware em C para os módulos TTControl (TTC32 / TTC2000; empresa do grupo), em ISOBUS Sprayer, ISOBUS Multidoser, Framework, manutenção de software ISOBUS e migração para a nova família de ECUs — aqui aprofundei ISOBUS e aprendi CANopen. No dia a dia: arquitetura modular e HAL, controle PID, sensores, EEPROM/FEE, telemetria CAN/J1939, IoT e BLE, VT-Designer, validação em laboratório e campo, visitas de teste de produto e uso ativo de IA para construir sistemas.</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Jan 2026 — Atual
-              <span class="timeline-place">Startup · Em fase inicial</span>
+              <span data-i18n="d_now2">Jan 2026 — Atual</span>
+              <span class="timeline-place"><span data-i18n="pl_start">Startup · Em fase inicial</span></span>
             </div>
             <div class="timeline-body">
               <h3>SmartChild</h3>
-              <div class="timeline-role">Construindo a SmartChild</div>
-              <p>Ainda sem produto lançado, com 5 sócios e foco em segurança infantil e familiar. Cuido da parte técnica dos produtos: arquitetura, hardware, firmware com IoT e BLE, aplicativo e site.</p>
+              <div class="timeline-role" data-i18n="r_smart">Construindo a SmartChild</div>
+              <p data-i18n="e_smart">Ainda sem produto lançado, com 5 sócios e foco em segurança infantil e familiar. Cuido da parte técnica dos produtos: arquitetura, hardware, firmware com IoT, BLE e beacon, aplicativo e site.</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Fev 2021 — Dez 2023
-              <span class="timeline-place">Curitiba, PR · Maior parte remoto</span>
+              <span data-i18n="d_agres">Fev 2021 — Dez 2023</span>
+              <span class="timeline-place"><span data-i18n="pl_agres">Curitiba, PR · Maior parte remoto</span></span>
             </div>
             <div class="timeline-body">
               <h3>Agres (atual Tecomec)</h3>
               <div class="timeline-role">Embedded Software Engineer</div>
-              <p>Desenvolvimento e manutenção de firmware para ECUs agrícolas (STM32, NXP LPC e TTControl) em C/C++ com FreeRTOS — onde aprendi mais sobre construção de firmware e software e ISOBUS (ISO 11783). Aplicações de pulverização e distribuição, comunicação IHM via CAN/J1939, Git submodules e início do uso de IA na reta final. Também escrevi o firmware que roda na jiga de testes de produção, na fábrica, em lotes grandes para detectar falhas de hardware.</p>
+              <p data-i18n="e_agres">Desenvolvimento e manutenção de firmware para ECUs agrícolas (STM32, NXP LPC e TTControl) em C/C++ com FreeRTOS — onde aprendi mais sobre construção de firmware e software e ISOBUS (ISO 11783). Aplicações de pulverização e distribuição, comunicação IHM via CAN/J1939, Git submodules e início do uso de IA na reta final. Também escrevi o firmware que roda na jiga de testes de produção, na fábrica, em lotes grandes para detectar falhas de hardware.</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Nov 2018 — Fev 2021
-              <span class="timeline-place">São José do Rio Preto, SP · Majoritário presencial</span>
+              <span data-i18n="d_agtech">Nov 2018 — Fev 2021</span>
+              <span class="timeline-place"><span data-i18n="pl_agtech">São José do Rio Preto, SP · Majoritário presencial</span></span>
             </div>
             <div class="timeline-body">
               <h3>AGTech agrotecnologia</h3>
               <div class="timeline-role">Embedded Software Engineer</div>
-              <p>Firmware e software para ECUs Rexroth (Bosch) e TTControl e IHMs STM32, em C/C++ com Qt no Linux SoC. Controle PID de pressão, RPM e vazão, calibração de sensores, rotinas de segurança, integração via CAN/USART e drivers PWM/digitais para atuadores. Foi meu primeiro contato com automação agrícola, eletrônica e IHMs.</p>
+              <p data-i18n="e_agtech">Firmware e software para ECUs Rexroth (Bosch) e TTControl e IHMs STM32, em C/C++ com Qt no Linux SoC. Controle PID de pressão, RPM e vazão, calibração de sensores, rotinas de segurança, integração via CAN/USART e drivers PWM/digitais para atuadores. Foi meu primeiro contato com automação agrícola, eletrônica e IHMs.</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Jan 2017 — Dez 2018
-              <span class="timeline-place">São José do Rio Preto, SP</span>
+              <span data-i18n="d_ler">Jan 2017 — Dez 2018</span>
+              <span class="timeline-place" data-i18n="pl_sjrp">São José do Rio Preto, SP</span>
             </div>
             <div class="timeline-body">
               <h3>LER — Laboratório de Engenharia Robótica (UNORP, atual UNORTE)</h3>
-              <div class="timeline-role">Iniciação científica</div>
-              <p>Pesquisa em sistemas embarcados e controle de equilíbrio dinâmico com Arduino (ATmega), geração de código no MATLAB/Simulink, sensores inerciais, ponte H e artigos publicados no CONIC. Foi meu primeiro contato com firmware e onde aprendi controle.</p>
+              <div class="timeline-role" data-i18n="r_ler">Iniciação científica</div>
+              <p data-i18n="e_ler">Pesquisa em sistemas embarcados e controle de equilíbrio dinâmico com Arduino (ATmega), geração de código no MATLAB/Simulink, sensores inerciais, ponte H e artigos publicados no CONIC. Foi meu primeiro contato com firmware e onde aprendi controle.</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Ago 2014 — Nov 2018
-              <span class="timeline-place">São José do Rio Preto, SP</span>
+              <span data-i18n="d_five">Ago 2014 — Nov 2018</span>
+              <span class="timeline-place" data-i18n="pl_sjrp2">São José do Rio Preto, SP</span>
             </div>
             <div class="timeline-body">
               <h3>Five Sytems — Engenharia de Sistemas Integrados</h3>
-              <div class="timeline-role">Projetista de instalações elétricas</div>
-              <p>Desenvolvimento de projetos elétricos, infraestrutura de lógica e telefonia, diagramas e sistemas de proteção contra descargas atmosféricas (AutoCAD).</p>
+              <div class="timeline-role" data-i18n="r_five">Projetista de instalações elétricas</div>
+              <p data-i18n="e_five">Desenvolvimento de projetos elétricos, infraestrutura de lógica e telefonia, diagramas e sistemas de proteção contra descargas atmosféricas (AutoCAD).</p>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-period">
-              Ago 2013 — Ago 2014
+              <span data-i18n="d_gen">Ago 2013 — Ago 2014</span>
               <span class="timeline-place">Monte Aprazível, SP</span>
             </div>
             <div class="timeline-body">
               <h3>Genesys Informática</h3>
-              <div class="timeline-role">Técnico de TI · manutenção de computadores</div>
-              <p>Um ano trabalhando com manutenção de computadores, entre o SENAI e os projetos elétricos.</p>
+              <div class="timeline-role" data-i18n="r_gen">Técnico de TI · manutenção de computadores</div>
+              <p data-i18n="e_gen">Um ano trabalhando com manutenção de computadores, entre o SENAI e os projetos elétricos.</p>
             </div>
           </article>
         </div>
 
-        <p class="timeline-note">Antes disso: Aprendiz SENAI — Eletricista de Manutenção na AGAVIC (2010–2011).</p>
+        <p class="timeline-note" data-i18n="e_note">Antes disso: Aprendiz SENAI — Eletricista de Manutenção na AGAVIC (2010–2011).</p>
 
-        <h3 class="subhead">Formação acadêmica e complementar</h3>
+        <h3 class="subhead" data-i18n="edu_title">Formação acadêmica e complementar</h3>
         <div class="cards cards-2">
           <article class="card">
             <div class="num">2014 — 2018</div>
-            <h3>Engenharia Elétrica e Eletrônica</h3>
-            <p>Bacharelado — UNORTE, Centro Universitário do Norte de São Paulo.</p>
+            <h3 data-i18n="edu1t">Engenharia Elétrica e Eletrônica</h3>
+            <p data-i18n="edu1p">Bacharelado — UNORTE, Centro Universitário do Norte de São Paulo.</p>
           </article>
           <article class="card">
             <div class="num">2021 — 2023 · UFMG</div>
-            <h3>Engenharia de Software Moderna</h3>
-            <p>Formação complementar em engenharia de software pela Universidade Federal de Minas Gerais.</p>
+            <h3 data-i18n="edu2t">Engenharia de Software Moderna</h3>
+            <p data-i18n="edu2p">Formação complementar em engenharia de software pela Universidade Federal de Minas Gerais.</p>
           </article>
           <article class="card">
             <div class="num">2021 — 2023 · Vector</div>
-            <h3>J1939 e ISOBUS</h3>
-            <p>Curso de protocolos automotivos e agrícolas pela Vector (durante o período na Agres/Tecomec).</p>
+            <h3 data-i18n="edu3t">J1939 e ISOBUS</h3>
+            <p data-i18n="edu3p">Curso de protocolos automotivos e agrícolas pela Vector (durante o período na Agres/Tecomec).</p>
           </article>
           <article class="card">
             <div class="num">2010 — 2011</div>
             <h3>SENAI Antonio Devisate</h3>
-            <p>Aprendizagem Industrial em Eletricista de Manutenção, incluindo Iniciação à Robótica.</p>
+            <p data-i18n="edu4p">Aprendizagem Industrial em Eletricista de Manutenção, incluindo Iniciação à Robótica.</p>
           </article>
         </div>
       </div>
@@ -962,20 +973,20 @@
     <section class="dark" id="projetos">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">04 / Projetos e publicações</div>
+          <div class="kicker" data-i18n="proj_k">04 / Projetos e publicações</div>
           <div>
-            <h2>Startup e pesquisa.</h2>
-            <p>A SmartChild e a pesquisa que virou capítulo de livro.</p>
+            <h2 data-i18n="proj_h">Startup e pesquisa.</h2>
+            <p data-i18n="proj_sub">A SmartChild e a pesquisa que virou capítulo de livro.</p>
           </div>
         </div>
         <div class="cards cards-2">
           <article class="card">
-            <div class="num">01 / Startup · Jan 2026</div>
-            <h3>SmartChild · segurança infantil e familiar</h3>
-            <p>Startup em fase inicial, ainda sem produto lançado, com 5 sócios. Cuido da parte técnica dos produtos.</p>
+            <div class="num" data-i18n="pr1n">01 / Startup · Jan 2026</div>
+            <h3 data-i18n="pr1t">SmartChild · segurança infantil e familiar</h3>
+            <p data-i18n="pr1p">Startup em fase inicial, ainda sem produto lançado, com 5 sócios. Cuido da parte técnica dos produtos.</p>
             <div class="card-meta">
               <div class="chips">
-                <span class="chip">IoT &amp; BLE</span>
+                <span class="chip">IoT · BLE · Beacon</span>
                 <span class="chip">Hardware &amp; código</span>
                 <span class="chip">App &amp; site</span>
               </div>
@@ -983,9 +994,9 @@
           </article>
 
           <article class="card">
-            <div class="num">02 / Pesquisa · 2017–2020</div>
-            <h3>Robô móvel de equilíbrio dinâmico</h3>
-            <p>Em 2017 e 2018, publiquei no CONIC estudos sobre controle de um robô móvel de equilíbrio dinâmico; em 2020, o tema virou capítulo pela Atena Editora, em coautoria com Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo.</p>
+            <div class="num" data-i18n="pr2n">02 / Pesquisa · 2017–2020</div>
+            <h3 data-i18n="pr2t">Robô móvel de equilíbrio dinâmico</h3>
+            <p data-i18n="pr2p">Em 2017 e 2018, publiquei no CONIC estudos sobre controle de um robô móvel de equilíbrio dinâmico; em 2020, o tema virou capítulo pela Atena Editora, em coautoria com Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo.</p>
             <div class="card-meta">
               <div class="chips">
                 <span class="chip">Sensores inerciais</span>
@@ -1008,36 +1019,36 @@
     <section id="competencias">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">05 / Competências</div>
+          <div class="kicker" data-i18n="sk_k">05 / Competências</div>
           <div>
-            <h2>Com o que trabalho.</h2>
-            <p>Firmware, controle e ISOBUS no centro; o restante é bagagem de outras frentes.</p>
+            <h2 data-i18n="sk_h">Com o que trabalho.</h2>
+            <p data-i18n="sk_sub">Ferramentas e tecnologias que uso no dia a dia.</p>
           </div>
         </div>
         <div class="skills">
           <article class="skill">
-            <h3>Firmware &amp; software</h3>
+            <h3 data-i18n="sk1t">Firmware &amp; software</h3>
             <p>Embedded C · C++ (OOP)<br>FreeRTOS · Linux SoC<br>Git (submodules) · CMake<br>HAL · máquinas de estados</p>
           </article>
           <article class="skill">
-            <h3>Hardware &amp; validação</h3>
+            <h3 data-i18n="sk2t">Hardware &amp; validação</h3>
             <p>TTControl (TTC32 / TTC2000)<br>Rexroth (Bosch) · STM32 / NXP LPC<br>EEPROM / FEE · sensores<br>Laboratório · campo · firmware de jiga</p>
           </article>
           <article class="skill">
-            <h3>Controle &amp; modelagem</h3>
+            <h3 data-i18n="sk3t">Controle &amp; modelagem</h3>
             <p>PID em malha fechada<br>Espaço de estados · LQR<br>Filtro de Kalman<br>Calibração · MATLAB / Simulink</p>
           </article>
           <article class="skill">
-            <h3>Redes, IHMs &amp; ISOBUS</h3>
+            <h3 data-i18n="sk4t">Redes, IHMs &amp; ISOBUS</h3>
             <p>ISOBUS (VT / TC / PCS / SCS)<br>J1939 · CAN<br>UART / USART · I2C · SPI<br>VT-Designer · Qt / QML</p>
           </article>
         </div>
         <div class="skills-extra">
-          <span><b>Em aprofundamento:</b> CANopen</span>
-          <span><b>Também já utilizei:</b> Python · SQL · AutoCAD (em outras frentes)</span>
+          <span><b data-i18n="sk_dl">Em aprofundamento:</b> <span data-i18n="sk_dv">CANopen</span></span>
+          <span><b data-i18n="sk_al">Também já utilizei:</b> <span data-i18n="sk_av">Python · SQL · AutoCAD (em outras frentes)</span></span>
           <span><b>Idiomas:</b> Português (nativo) · Inglês (profissional)</span>
-          <span><b>Avaliações aprovadas no LinkedIn:</b> C · C++ · Git</span>
-          <span><b>IA no dia a dia:</b> uso para construir sistemas</span>
+          <span><b data-i18n="sk_el">Avaliações aprovadas no LinkedIn:</b> <span data-i18n="sk_ev">C · C++ · Git</span></span>
+          <span><b data-i18n="sk_il">IA no dia a dia:</b> <span data-i18n="sk_iv">uso para construir sistemas</span></span>
         </div>
       </div>
     </section>
@@ -1045,10 +1056,10 @@
     <section class="contact" id="contato">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">06 / Contato</div>
+          <div class="kicker" data-i18n="ct_k">06 / Contato</div>
           <div>
-            <h2>Vamos conversar?</h2>
-            <p>Fale comigo sobre firmware, controle e ISOBUS.</p>
+            <h2 data-i18n="ct_h">Vamos conversar?</h2>
+            <p data-i18n="ct_sub">Fale comigo sobre firmware, controle e ISOBUS.</p>
           </div>
         </div>
         <div class="contact-links">
@@ -1065,8 +1076,67 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Alex Sandro Garefa</span>
-      <span>Portfólio profissional</span>
+      <span data-i18n="ft_role">Portfólio profissional</span>
     </div>
   </footer>
+
+  <script>
+  (() => {
+    const T = {"en": {"skip": "Skip to content", "logo_aria": "Alex, home", "nav_aria": "Main navigation", "lang_aria": "Language", "nav_about": "About", "nav_work": "Work", "nav_exp": "Experience", "nav_projects": "Projects", "nav_skills": "Skills", "nav_contact": "Contact", "hero_eyebrow": "Embedded C/C++ · Control · ISOBUS · Machine automation", "hero_p": "Embedded software engineer at HYDAC; I also help build SmartChild, an early-stage startup focused on child and family safety. I work with C/C++ firmware, closed-loop control, and ISOBUS for agricultural and industrial machines — from sensor to actuator, from lab to field.", "hero_cta_work": "See my work", "hero_cta_contact": "Get in touch", "p1t": "Since 2016", "p1s": "Firmware for embedded systems", "p2t": "Focus", "p2s": "Agricultural and industrial machines", "p3t": "Lab to field", "p3s": "Validation and real delivery", "about_k": "01 / About me", "about_h": "I look at the whole machine — not just the code.", "about_sub": "C/C++ firmware for agricultural and industrial machine ECUs — from PID control to ISOBUS.", "about_p1": "I started at SENAI, between electrical maintenance and robotics. Then came computer maintenance and electrical design. In the robotics lab I had my first contact with firmware and learned control — that’s where these parts came together.", "about_p2": "Then came agricultural automation, electronics, and HMIs. Over time, I learned more about building firmware and software, ISOBUS, and CANopen. Today I work with PID control, sensors, and CAN/J1939 telemetry.", "about_p3": "I also help build SmartChild, an early-stage startup focused on child and family safety — I handle the technical side of the products: hardware, firmware with IoT, BLE, and beacon, app, and website. I use AI every day to build systems and I like modular, readable, easy-to-maintain software.", "av1l": "What I value", "av1v": "Responsibility and commitment", "av2l": "How I work", "av2v": "From hardware to the field, with method", "av3l": "Location", "av3v": "Ribeirão Preto, SP · São José do Rio Preto, SP, Brazil", "av4l": "Languages", "av4v": "Portuguese (native) · English (professional) · Spanish (basic)", "work_k": "02 / Technical work", "work_h": "Three sides of the same work.", "work_sub": "Firmware, control, and ECU integration.", "w1t": "Firmware, architecture & HAL", "w1p": "C/C++ firmware with modular architecture, HAL, reusable libraries, sensors, non-volatile memory, and portability across platforms.", "w2t": "Control & automation", "w2p": "PID control for valves, motors, and H-bridges, calibration, and safety routines. Test firmware for the production jig, with lab and field validation.", "w3t": "Networks, HMIs & integration", "w3p": "ECU integration and diagnostics over ISOBUS, J1939, and CAN, with telemetry and embedded HMIs in VT-Designer and Qt.", "exp_k": "03 / Experience & education", "exp_h": "From SENAI to machine firmware.", "exp_sub": "Experience, education, and what I learned in each role.", "d_now": "Jan 2024 — Present", "pl_hydac": "Indaiatuba / São Bernardo do Campo, SP · Remote", "e_hydac": "C firmware for TTControl modules (TTC32 / TTC2000; part of the group), on ISOBUS Sprayer, ISOBUS Multidoser, Framework, ISOBUS software maintenance, and migration to the new ECU family — here I deepened ISOBUS and learned CANopen. Day to day: modular architecture and HAL, PID control, sensors, EEPROM/FEE, CAN/J1939 telemetry, IoT and BLE, VT-Designer, lab and field validation, product test visits, and active use of AI to build systems.", "d_now2": "Jan 2026 — Present", "pl_start": "Startup · Early stage", "r_smart": "Building SmartChild", "e_smart": "No product launched yet, with 5 partners and a focus on child and family safety. I handle the technical side of the products: architecture, hardware, firmware with IoT, BLE, and beacon, app, and website.", "d_agres": "Feb 2021 — Dec 2023", "pl_agres": "Curitiba, PR · Mostly remote", "e_agres": "Development and maintenance of firmware for agricultural ECUs (STM32, NXP LPC, and TTControl) in C/C++ with FreeRTOS — where I learned more about building firmware and software and ISOBUS (ISO 11783). Spraying and distribution applications, HMI communication over CAN/J1939, Git submodules, and first use of AI tools near the end. I also wrote the firmware that runs on the production test jig, used at the factory on large batches to detect hardware faults.", "d_agtech": "Nov 2018 — Feb 2021", "pl_agtech": "São José do Rio Preto, SP · Mostly on-site", "e_agtech": "Firmware and software for Rexroth (Bosch) and TTControl ECUs and STM32 HMIs, in C/C++ with Qt on Linux SoC. PID control for pressure, RPM, and flow, sensor calibration, safety routines, CAN/USART integration, and digital/PWM drivers for actuators. This was my first contact with agricultural automation, electronics, and HMIs.", "d_ler": "Jan 2017 — Dec 2018", "pl_sjrp": "São José do Rio Preto, SP", "r_ler": "Undergraduate research", "e_ler": "Research in embedded systems and dynamic balance control with Arduino (ATmega), code generation in MATLAB/Simulink, inertial sensors, H-bridge, and papers published at CONIC. This was my first contact with firmware and where I learned control.", "d_five": "Aug 2014 — Nov 2018", "pl_sjrp2": "São José do Rio Preto, SP", "r_five": "Electrical design drafter", "e_five": "Electrical design, logic and telephony infrastructure, diagrams, and lightning protection systems (AutoCAD).", "d_gen": "Aug 2013 — Aug 2014", "r_gen": "IT technician · computer maintenance", "e_gen": "One year working with computer maintenance, between SENAI and electrical design.", "e_note": "Before that: SENAI apprentice — Maintenance Electrician at AGAVIC (2010–2011).", "edu_title": "Education and complementary training", "edu1t": "Electrical and Electronic Engineering", "edu1p": "Bachelor's degree — UNORTE, Centro Universitário do Norte de São Paulo.", "edu2t": "Modern Software Engineering", "edu2p": "Complementary training in software engineering at the Federal University of Minas Gerais (UFMG).", "edu3t": "J1939 and ISOBUS", "edu3p": "Automotive and agricultural protocols course by Vector (during the time at Agres/Tecomec).", "edu4p": "Industrial Apprenticeship in Maintenance Electrician, including an Introduction to Robotics module.", "proj_k": "04 / Projects & publications", "proj_h": "Startup and research.", "proj_sub": "SmartChild and the research that became a book chapter.", "pr1n": "01 / Startup · Jan 2026", "pr1t": "SmartChild · child and family safety", "pr1p": "Early-stage startup, no product launched yet, with 5 partners. I handle the technical side of the products.", "pr2n": "02 / Research · 2017–2020", "pr2t": "Self-balancing mobile robot", "pr2p": "In 2017 and 2018, I published CONIC studies on control of a self-balancing mobile robot; in 2020, the topic became a chapter published by Atena Editora, co-authored with Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora, and Flavio Eduardo Tapparo.", "sk_k": "05 / Skills", "sk_h": "What I work with.", "sk_sub": "Tools and technologies I use day to day.", "sk1t": "Firmware & software", "sk2t": "Hardware & validation", "sk3t": "Control & modeling", "sk4t": "Networks, HMIs & ISOBUS", "sk_dl": "Going deeper into:", "sk_dv": "CANopen", "sk_al": "Also used before:", "sk_av": "Python · SQL · AutoCAD (in other roles)", "sk_ll": "Languages:", "sk_lv": "Portuguese (native) · English (professional) · Spanish (basic)", "sk_el": "LinkedIn skill assessments:", "sk_ev": "C · C++ · Git", "sk_il": "AI day to day:", "sk_iv": "using it to build systems", "ct_k": "06 / Contact", "ct_h": "Let's talk?", "ct_sub": "Get in touch about firmware, control, and ISOBUS.", "ft_role": "Professional portfolio"}, "es": {"skip": "Saltar al contenido", "logo_aria": "Alex, inicio", "nav_aria": "Navegación principal", "lang_aria": "Idioma", "nav_about": "Sobre mí", "nav_work": "Trabajo", "nav_exp": "Trayectoria", "nav_projects": "Proyectos", "nav_skills": "Habilidades", "nav_contact": "Contacto", "hero_eyebrow": "C/C++ embebido · Control · ISOBUS · Automatización de máquinas", "hero_p": "Ingeniero de software embebido en HYDAC; también ayudo a construir SmartChild, una startup en etapa inicial enfocada en la seguridad infantil y familiar. Trabajo con firmware en C/C++, control en lazo cerrado e ISOBUS para máquinas agrícolas e industriales — del sensor al actuador, del laboratorio al campo.", "hero_cta_work": "Ver mi trabajo", "hero_cta_contact": "Ponerse en contacto", "p1t": "Desde 2016", "p1s": "Firmware en sistemas embebidos", "p2t": "Actuación", "p2s": "Máquinas agrícolas e industriales", "p3t": "Del laboratorio al campo", "p3s": "Validación y entrega real", "about_k": "01 / Sobre mí", "about_h": "Miro la máquina completa — no solo el código.", "about_sub": "Firmware en C/C++ para ECUs de máquinas agrícolas e industriales — del control PID al ISOBUS.", "about_p1": "Empecé en el SENAI, entre mantenimiento eléctrico y robótica. Después vinieron el mantenimiento de computadoras y los proyectos eléctricos. En el laboratorio de robótica tuve mi primer contacto con firmware y aprendí control — ahí fue donde esas partes se encontraron.", "about_p2": "Después llegaron la automatización agrícola, la electrónica y las IHMs. Con el tiempo, aprendí más sobre la construcción de firmware y software, ISOBUS y CANopen. Hoy trabajo con control PID, sensores y telemetría CAN/J1939.", "about_p3": "También ayudo a construir SmartChild, una startup en etapa inicial enfocada en la seguridad infantil y familiar — me encargo de la parte técnica de los productos: hardware, firmware con IoT, BLE y beacon, aplicación y sitio web. Uso IA todos los días para construir sistemas y me gusta el software modular, legible y fácil de mantener.", "av1l": "Lo que valoro", "av1v": "Responsabilidad y compromiso", "av2l": "Cómo trabajo", "av2v": "Del hardware al campo, con método", "av3l": "Ubicación", "av3v": "Ribeirão Preto, SP · São José do Rio Preto, SP, Brasil", "av4l": "Idiomas", "av4v": "Portugués (nativo) · Inglés (profesional) · Español (básico)", "work_k": "02 / Trabajo técnico", "work_h": "Tres frentes del mismo trabajo.", "work_sub": "Firmware, control e integración entre ECUs.", "w1t": "Firmware, arquitectura y HAL", "w1p": "Firmware en C/C++ con arquitectura modular, HAL, bibliotecas reutilizables, sensores, memoria no volátil y portabilidad entre plataformas.", "w2t": "Control y automatización", "w2p": "Control PID para válvulas, motores y puentes H, calibración y rutinas de seguridad. Firmware de prueba para la jiga de producción, con validación en laboratorio y en campo.", "w3t": "Redes, IHMs e integración", "w3p": "Integración y diagnóstico entre ECUs por ISOBUS, J1939 y CAN, con telemetría e IHMs embebidas en VT-Designer y Qt.", "exp_k": "03 / Experiencia y formación", "exp_h": "Del SENAI al firmware de máquina.", "exp_sub": "Experiencias, formación y lo que aprendí en cada una.", "d_now": "Ene 2024 — Actual", "pl_hydac": "Indaiatuba / São Bernardo do Campo, SP · Remoto", "e_hydac": "Firmware en C para los módulos TTControl (TTC32 / TTC2000; empresa del grupo), en ISOBUS Sprayer, ISOBUS Multidoser, Framework, mantenimiento de software ISOBUS y migración a la nueva familia de ECUs — aquí profundicé en ISOBUS y aprendí CANopen. En el día a día: arquitectura modular y HAL, control PID, sensores, EEPROM/FEE, telemetría CAN/J1939, IoT y BLE, VT-Designer, validación en laboratorio y campo, visitas de prueba de producto y uso activo de IA para construir sistemas.", "d_now2": "Ene 2026 — Actual", "pl_start": "Startup · En fase inicial", "r_smart": "Construyendo SmartChild", "e_smart": "Aún sin producto lanzado, con 5 socios y enfoque en la seguridad infantil y familiar. Me encargo de la parte técnica de los productos: arquitectura, hardware, firmware con IoT, BLE y beacon, aplicación y sitio web.", "d_agres": "Feb 2021 — Dic 2023", "pl_agres": "Curitiba, PR · Mayormente remoto", "e_agres": "Desarrollo y mantenimiento de firmware para ECUs agrícolas (STM32, NXP LPC y TTControl) en C/C++ con FreeRTOS — donde aprendí más sobre la construcción de firmware y software e ISOBUS (ISO 11783). Aplicaciones de pulverización y distribución, comunicación con IHM por CAN/J1939, Git submodules e inicio del uso de IA al final. También escribí el firmware que corre en la jiga de pruebas de producción, en la fábrica, en lotes grandes para detectar fallas de hardware.", "d_agtech": "Nov 2018 — Feb 2021", "pl_agtech": "São José do Rio Preto, SP · Mayormente presencial", "e_agtech": "Firmware y software para ECUs Rexroth (Bosch) y TTControl e IHMs STM32, en C/C++ con Qt en Linux SoC. Control PID de presión, RPM y caudal, calibración de sensores, rutinas de seguridad, integración por CAN/USART y drivers PWM/digitales para actuadores. Fue mi primer contacto con automatización agrícola, electrónica e IHMs.", "d_ler": "Ene 2017 — Dic 2018", "pl_sjrp": "São José do Rio Preto, SP", "r_ler": "Iniciación científica", "e_ler": "Investigación en sistemas embebidos y control de equilibrio dinámico con Arduino (ATmega), generación de código en MATLAB/Simulink, sensores inerciales, puente H y artículos publicados en CONIC. Fue mi primer contacto con firmware y donde aprendí control.", "d_five": "Ago 2014 — Nov 2018", "pl_sjrp2": "São José do Rio Preto, SP", "r_five": "Proyectista de instalaciones eléctricas", "e_five": "Desarrollo de proyectos eléctricos, infraestructura de lógica y telefonía, diagramas y sistemas de protección contra descargas atmosféricas (AutoCAD).", "d_gen": "Ago 2013 — Ago 2014", "r_gen": "Técnico de TI · mantenimiento de computadoras", "e_gen": "Un año trabajando con mantenimiento de computadoras, entre el SENAI y los proyectos eléctricos.", "e_note": "Antes de eso: Aprendiz SENAI — Electricista de Mantenimiento en AGAVIC (2010–2011).", "edu_title": "Formación académica y complementaria", "edu1t": "Ingeniería Eléctrica y Electrónica", "edu1p": "Grado — UNORTE, Centro Universitário do Norte de São Paulo.", "edu2t": "Ingeniería de Software Moderna", "edu2p": "Formación complementaria en ingeniería de software por la Universidad Federal de Minas Gerais (UFMG).", "edu3t": "J1939 e ISOBUS", "edu3p": "Curso de protocolos automotrices y agrícolas por Vector (durante el período en Agres/Tecomec).", "edu4p": "Aprendizaje industrial en Electricista de Mantenimiento, incluyendo un módulo de Iniciación a la Robótica.", "proj_k": "04 / Proyectos y publicaciones", "proj_h": "Startup e investigación.", "proj_sub": "SmartChild y la investigación que se convirtió en capítulo de libro.", "pr1n": "01 / Startup · Ene 2026", "pr1t": "SmartChild · seguridad infantil y familiar", "pr1p": "Startup en etapa inicial, aún sin producto lanzado, con 5 socios. Me encargo de la parte técnica de los productos.", "pr2n": "02 / Investigación · 2017–2020", "pr2t": "Robot móvil de equilibrio dinámico", "pr2p": "En 2017 y 2018 publiqué en CONIC estudios sobre el control de un robot móvil de equilibrio dinámico; en 2020, el tema se convirtió en un capítulo publicado por Atena Editora, en coautoría con Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora y Flavio Eduardo Tapparo.", "sk_k": "05 / Habilidades", "sk_h": "Con qué trabajo.", "sk_sub": "Herramientas y tecnologías que uso en el día a día.", "sk1t": "Firmware y software", "sk2t": "Hardware y validación", "sk3t": "Control y modelado", "sk4t": "Redes, IHMs e ISOBUS", "sk_dl": "Profundizando en:", "sk_dv": "CANopen", "sk_al": "También he usado:", "sk_av": "Python · SQL · AutoCAD (en otras frentes)", "sk_ll": "Idiomas:", "sk_lv": "Portugués (nativo) · Inglés (profesional) · Español (básico)", "sk_el": "Evaluaciones aprobadas en LinkedIn:", "sk_ev": "C · C++ · Git", "sk_il": "IA en el día a día:", "sk_iv": "la uso para construir sistemas", "ct_k": "06 / Contacto", "ct_h": "¿Hablamos?", "ct_sub": "Escríbeme sobre firmware, control e ISOBUS.", "ft_role": "Portafolio profesional"}};
+    const META = {"pt": {"title": "Alex Sandro Garefa — Firmware, Controle & ISOBUS", "desc": "Alex Sandro Garefa — engenheiro de software embarcado na HYDAC. Firmware em C/C++, controle em malha fechada e ISOBUS para automação de máquinas agrícolas e industriais.", "ogdesc": "Firmware em C/C++, controle em malha fechada e ISOBUS para automação de máquinas agrícolas e industriais. Engenheiro de software embarcado na HYDAC; ajudo a construir a SmartChild, startup de segurança infantil e familiar.", "locale": "pt_BR"}, "en": {"title": "Alex Sandro Garefa — Firmware, Control & ISOBUS", "desc": "Alex Sandro Garefa — embedded software engineer at HYDAC. C/C++ firmware, closed-loop control, and ISOBUS for agricultural and industrial machine automation.", "ogdesc": "C/C++ firmware, closed-loop control, and ISOBUS for agricultural and industrial machine automation. Embedded software engineer at HYDAC; also helping build SmartChild, a child and family safety startup.", "locale": "en_US"}, "es": {"title": "Alex Sandro Garefa — Firmware, Control e ISOBUS", "desc": "Alex Sandro Garefa — ingeniero de software embebido en HYDAC. Firmware en C/C++, control en lazo cerrado e ISOBUS para la automatización de máquinas agrícolas e industriales.", "ogdesc": "Firmware en C/C++, control en lazo cerrado e ISOBUS para la automatización de máquinas agrícolas e industriales. Ingeniero de software embebido en HYDAC; también ayudo a construir SmartChild, una startup de seguridad infantil y familiar.", "locale": "es_ES"}};
+    const html = document.documentElement;
+    const btns = Array.from(document.querySelectorAll('.lang-btn[data-lang]'));
+
+    function setMeta(lang) {
+      const m = META[lang] || META.pt;
+      document.title = m.title;
+      const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); };
+      set('meta[name="description"]','content', m.desc);
+      set('meta[property="og:title"]','content', m.title);
+      set('meta[property="og:description"]','content', m.ogdesc);
+      set('meta[property="og:locale"]','content', m.locale);
+      set('meta[name="twitter:title"]','content', m.title);
+      set('meta[name="twitter:description"]','content', m.desc);
+    }
+
+    function applyLang(lang) {
+      const dict = T[lang] || {};
+      html.lang = lang === 'en' ? 'en' : (lang === 'es' ? 'es' : 'pt-BR');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (lang === 'pt') {
+          if (!el.dataset.pt) el.dataset.pt = el.textContent;
+          el.textContent = el.dataset.pt;
+        } else if (dict[k]) {
+          if (!el.dataset.pt) el.dataset.pt = el.textContent;
+          el.textContent = dict[k];
+        }
+      });
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        const k = el.getAttribute('data-i18n-aria');
+        if (lang === 'pt') {
+          if (!el.dataset.ptAria) el.dataset.ptAria = el.getAttribute('aria-label') || '';
+          if (el.dataset.ptAria) el.setAttribute('aria-label', el.dataset.ptAria);
+        } else if (dict[k]) {
+          if (!el.dataset.ptAria) el.dataset.ptAria = el.getAttribute('aria-label') || '';
+          el.setAttribute('aria-label', dict[k]);
+        }
+      });
+      btns.forEach(b => {
+        const on = b.dataset.lang === lang;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      setMeta(lang);
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+
+    btns.forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    let initial = 'pt';
+    try { initial = localStorage.getItem('lang') || 'pt'; } catch (e) {}
+    if (!['pt','en','es'].includes(initial)) initial = 'pt';
+    if (initial !== 'pt') applyLang(initial);
+  })();
+  </script>
 </body>
 </html>
