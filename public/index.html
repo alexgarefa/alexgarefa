@@ -4,31 +4,873 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10231d">
-  <meta name="description" content="Alex Sandro Garefa — engenheiro de firmware, hardware, sistemas de controle e tecnologia aplicada à agricultura.">
-  <title>Alex Sandro Garefa — Firmware & Controle</title>
+  <meta name="description" content="Alex Sandro Garefa — engenheiro de software embarcado, firmware em C/C++, controle em malha fechada e sistemas para máquinas agrícolas e industriais.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Alex Sandro Garefa — Firmware & Controle">
+  <meta property="og:description" content="Engenheiro de software embarcado na HYDAC e cofundador técnico da SmartChild. Firmware em C/C++, ISOBUS, J1939, FreeRTOS, TTControl e controle aplicado.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2310231d'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23f5f6f1'%3Ea%3Ctspan fill='%23c8f169'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <title>Alex Sandro Garefa — Firmware &amp; Controle</title>
   <style>
-    :root{--ink:#10231d;--muted:#67736d;--paper:#f5f6f1;--white:#fff;--green:#c8f169;--line:#dce2da;--deep:#10231d;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6}a{color:inherit} .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
-    header{position:absolute;top:0;left:0;right:0;z-index:2;color:white}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff30}.logo{font-weight:750;letter-spacing:-.04em;font-size:20px}.logo span{color:var(--green)}nav{display:flex;gap:28px}nav a{font-size:13px;color:#d0d8d3;text-decoration:none}nav a:hover{color:var(--green)}
-    .hero{background:var(--deep);color:white;min-height:660px;padding:160px 0 84px;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:570px;height:570px;right:-90px;top:110px;border-radius:50%;background:radial-gradient(circle at 45% 45%,#c8f16925,#c8f16900 68%);border:1px solid #ffffff12}.hero-content{position:relative;z-index:1;max-width:750px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--green);font-weight:700}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,8vw,100px);line-height:.98;letter-spacing:-.055em;margin:24px 0}.hero h1 em{font-weight:400;color:var(--green)}.hero p{font-size:18px;max-width:570px;color:#c5cec8;margin:28px 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 19px;border-radius:3px;text-decoration:none;font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:10px}.btn.primary{background:var(--green);color:var(--ink)}.btn.outline{border:1px solid #ffffff55;color:white}.hero-note{position:absolute;right:0;bottom:65px;z-index:1;color:#aab5ae;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-    section{padding:100px 0}.section-head{display:grid;grid-template-columns:1fr 2fr;gap:40px;margin-bottom:52px}.kicker{font-size:12px;color:#66863d;letter-spacing:.14em;font-weight:750;text-transform:uppercase}.section-head h2{font:400 clamp(36px,5vw,58px)/1.04 var(--serif);letter-spacing:-.04em;margin:0;max-width:680px}.section-head p{margin:16px 0 0;max-width:620px;color:var(--muted)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}.about-copy{font-size:20px;line-height:1.55;max-width:600px}.about-copy p{margin-top:0}.focus-list{border-top:1px solid var(--line)}.focus-item{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.focus-item b{font-size:14px}.focus-item span{font-size:13px;color:var(--muted);text-align:right}
-    .dark{background:#e9ede5}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:27px;background:var(--white);border:1px solid var(--line);min-height:220px}.card .num{font:italic 20px var(--serif);color:#739447}.card h3{margin:26px 0 8px;font-size:19px;letter-spacing:-.02em}.card p{font-size:14px;color:var(--muted);margin:0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.chip{font-size:11px;padding:6px 9px;background:#edf2e7;color:#415630;border-radius:2px}
-    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:20px 0;border-top:1px solid var(--line)}.skill h3{font-size:14px;margin:0 0 10px}.skill p{font-size:13px;color:var(--muted);margin:0;line-height:1.8}
-    .contact{background:var(--deep);color:white;padding:92px 0}.contact .section-head h2{color:white}.contact .section-head p{color:#b9c5bd}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.contact-links a{padding:13px 18px;border:1px solid #ffffff55;text-decoration:none;font-size:13px}.contact-links a:hover{border-color:var(--green);color:var(--green)}footer{background:var(--deep);color:#aab5ae;border-top:1px solid #ffffff22;padding:22px 0;font-size:12px}footer .wrap{display:flex;justify-content:space-between}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.nav{height:68px}nav{gap:12px}nav a{font-size:11px}.nav .hide-mobile{display:none}.hero{min-height:620px;padding-top:140px}.hero-note{display:none}section{padding:72px 0}.section-head{grid-template-columns:1fr;gap:18px;margin-bottom:35px}.about-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr}.card{min-height:auto}.skills{grid-template-columns:repeat(2,1fr)}.event{grid-template-columns:1fr;gap:8px;padding-bottom:32px}footer .wrap{gap:8px;flex-direction:column}}
+    :root {
+      --ink: #10231d;
+      --muted: #67736d;
+      --paper: #f5f6f1;
+      --surface: #e9ede5;
+      --white: #fff;
+      --green: #c8f169;
+      --line: #dce2da;
+      --deep: #10231d;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+    a:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: min(1160px, calc(100% - 48px));
+      margin: auto;
+    }
+
+    /* Header & navigation */
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      color: var(--white);
+    }
+
+    .nav {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ffffff30;
+    }
+
+    .logo {
+      font-weight: 750;
+      letter-spacing: -0.04em;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--green); }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      font-size: 13px;
+      color: #d0d8d3;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover { color: var(--green); }
+
+    /* Hero */
+    .hero {
+      background: var(--deep);
+      color: var(--white);
+      min-height: 660px;
+      padding: 160px 0 84px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 570px;
+      height: 570px;
+      right: -90px;
+      top: 110px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 45% 45%, #c8f16925, #c8f16900 68%);
+      border: 1px solid #ffffff12;
+      pointer-events: none;
+    }
+
+    .hero .wrap { position: relative; }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 750px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(52px, 8vw, 100px);
+      line-height: 0.98;
+      letter-spacing: -0.055em;
+      margin: 24px 0;
+    }
+
+    .hero h1 em {
+      font-weight: 400;
+      color: var(--green);
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 590px;
+      color: #c5cec8;
+      margin: 28px 0 34px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 13px 19px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: opacity 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn.primary {
+      background: var(--green);
+      color: var(--ink);
+    }
+
+    .btn.primary:hover { opacity: 0.9; }
+
+    .btn.outline {
+      border: 1px solid #ffffff55;
+      color: var(--white);
+    }
+
+    .btn.outline:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .hero-note {
+      position: absolute;
+      right: 0;
+      bottom: 6px;
+      z-index: 1;
+      color: #aab5ae;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Sections */
+    section { padding: 96px 0; }
+    .dark { background: var(--surface); }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 40px;
+      margin-bottom: 52px;
+    }
+
+    .kicker {
+      font-size: 12px;
+      color: #66863d;
+      letter-spacing: 0.14em;
+      font-weight: 750;
+      text-transform: uppercase;
+    }
+
+    .section-head h2 {
+      font: 400 clamp(36px, 5vw, 58px) / 1.04 var(--serif);
+      letter-spacing: -0.04em;
+      margin: 0;
+      max-width: 680px;
+    }
+
+    .section-head p {
+      margin: 16px 0 0;
+      max-width: 620px;
+      color: var(--muted);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+    }
+
+    .about-copy {
+      font-size: 19px;
+      line-height: 1.6;
+      max-width: 600px;
+    }
+
+    .about-copy p { margin: 0 0 18px; }
+    .about-copy p:last-child { margin-bottom: 0; }
+
+    .focus-list { border-top: 1px solid var(--line); }
+
+    .focus-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .focus-item b { font-size: 14px; }
+    .focus-item span {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .cards-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+      padding: 27px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card.span-2 {
+      grid-column: 1 / -1;
+    }
+
+    .card .num {
+      font: italic 18px var(--serif);
+      color: #66863d;
+    }
+
+    .card h3 {
+      margin: 22px 0 8px;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .card-meta {
+      margin-top: auto;
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      font-size: 11px;
+      padding: 6px 10px;
+      background: #edf2e7;
+      color: #364b26;
+      border-radius: 2px;
+      border: 1px solid transparent;
+    }
+
+    a.chip {
+      text-decoration: none;
+      font-weight: 600;
+      border-color: #d4e0c7;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    a.chip:hover {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--green);
+    }
+
+    /* Timeline (Experiência) */
+    .timeline {
+      border-top: 1px solid var(--line);
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 32px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timeline-period {
+      font-size: 13px;
+      font-weight: 700;
+      color: #567330;
+      letter-spacing: 0.02em;
+    }
+
+    .timeline-place {
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .timeline-body h3 {
+      margin: 0;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+    }
+
+    .timeline-role {
+      font-size: 14px;
+      color: #415630;
+      font-weight: 600;
+      margin: 4px 0 10px;
+    }
+
+    .timeline-body p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .timeline-note {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .subhead {
+      margin: 56px 0 20px;
+      font-size: 12px;
+      color: #66863d;
+      letter-spacing: 0.14em;
+      font-weight: 750;
+      text-transform: uppercase;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .skill {
+      padding: 20px 0;
+      border-top: 1px solid #c9d2c6;
+    }
+
+    .skill h3 {
+      font-size: 14px;
+      margin: 0 0 10px;
+    }
+
+    .skill p {
+      font-size: 13px;
+      color: #4f5c55;
+      margin: 0;
+      line-height: 1.9;
+    }
+
+    .skills-extra {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #c9d2c6;
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: #4f5c55;
+    }
+
+    .skills-extra b { color: var(--ink); }
+
+    /* Contact & footer */
+    .contact {
+      background: var(--deep);
+      color: var(--white);
+      padding: 92px 0;
+    }
+
+    .contact .kicker { color: var(--green); }
+    .contact .section-head h2 { color: var(--white); }
+    .contact .section-head p { color: #b9c5bd; }
+
+    .contact-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links a {
+      padding: 13px 18px;
+      border: 1px solid #ffffff55;
+      border-radius: 3px;
+      text-decoration: none;
+      font-size: 13px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .contact-links a:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    footer {
+      background: var(--deep);
+      color: #aab5ae;
+      border-top: 1px solid #ffffff22;
+      padding: 22px 0;
+      font-size: 12px;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .skills { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 600px); }
+      .nav { height: 68px; }
+      nav { gap: 14px; }
+      nav a { font-size: 12px; }
+      .nav .hide-mobile { display: none; }
+
+      .hero {
+        min-height: 600px;
+        padding: 136px 0 72px;
+      }
+
+      .hero-note { display: none; }
+
+      section { padding: 72px 0; }
+      .section-head {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-bottom: 36px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .cards,
+      .cards-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 22px 0;
+      }
+
+      .skills { grid-template-columns: 1fr; gap: 8px; }
+      .skills-extra { gap: 12px 24px; }
+
+      footer .wrap { flex-direction: column; }
+    }
   </style>
 </head>
 <body>
-  <header><div class="wrap nav"><a class="logo" href="#inicio" aria-label="Alex, início">alex<span>.</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#trajetoria">Trajetória</a><a class="hide-mobile" href="#projetos">Projetos</a><a class="hide-mobile" href="#competencias">Competências</a><a href="#contato">Contato</a></nav></div></header>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#inicio" aria-label="Alex, início">alex<span>.</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a class="hide-mobile" href="#projetos">Projetos</a>
+        <a class="hide-mobile" href="#competencias">Competências</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <section class="hero" id="inicio"><div class="wrap"><div class="hero-content"><div class="eyebrow">Firmware · Controle · Sistemas embarcados</div><h1>Alex Sandro<br><em>Garefa.</em></h1><p>Engenheiro de firmware na HYDAC, cofundador da SmartChild e profissional de sistemas embarcados. Crio software e bibliotecas para aproximar controle, sensores, hardware e comunicação em máquinas agrícolas e industriais.</p><div class="actions"><a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a><a class="btn outline" href="#contato">Entre em contato</a></div></div><div class="hero-note">ISOBUS · CANopen · TTControl · C</div></div></section>
-    <section id="sobre"><div class="wrap"><div class="section-head"><div class="kicker">01 / Sobre mim</div><div><h2>Engenharia com responsabilidade até a entrega.</h2><p>Desenvolvo software embarcado e soluções de controle para sistemas que precisam ser claros, robustos e confiáveis em campo.</p></div></div><div class="about-grid"><div class="about-copy"><p>Meu trabalho atravessa a aplicação e o hardware: desenho a estrutura do software, construo bibliotecas reutilizáveis, integro sensores e redes e acompanho a lógica até o comportamento da máquina.</p></div><div class="focus-list"><div class="focus-item"><b>Como trabalho</b><span>Lealdade, responsabilidade e compromisso</span></div><div class="focus-item"><b>Especialidade</b><span>Firmware, controle e integração</span></div><div class="focus-item"><b>Aplicação</b><span>Máquinas agrícolas e sistemas industriais</span></div></div></div></div></section>
-    <section class="dark" id="atuacao"><div class="wrap"><div class="section-head"><div class="kicker">02 / Atuação técnica</div><div><h2>Do sinal do sensor ao controle da máquina.</h2><p>Experiência prática em firmware, camadas de hardware, bibliotecas e protocolos de comunicação.</p></div></div><div class="cards"><article class="card"><div class="num">01</div><h3>Firmware, HAL & sensores</h3><p>Desenvolvimento em C de componentes e bibliotecas para aquisição de sensores, abstração de hardware e configuração retentiva.</p><div class="chips"><span class="chip">C</span><span class="chip">HAL</span><span class="chip">Sensores</span><span class="chip">Retentivo</span></div></article><article class="card"><div class="num">02</div><h3>Controle & automação</h3><p>Bibliotecas de controle e lógica de aplicação para dosadores, seções e operações de máquinas agrícolas.</p><div class="chips"><span class="chip">PID</span><span class="chip">Controle de taxa</span><span class="chip">Calibração</span></div></article><article class="card"><div class="num">03</div><h3>Redes & integração</h3><p>Integração, arquitetura e diagnóstico envolvendo ISOBUS, CANopen e plataformas TTControl.</p><div class="chips"><span class="chip">ISOBUS VT / TC</span><span class="chip">PCS / SCS</span><span class="chip">CANopen</span><span class="chip">TTControl</span></div></article></div></div></section>
-    <section id="trajetoria"><div class="wrap"><div class="section-head"><div class="kicker">03 / Experiência & formação</div><div><h2>Construção de sistemas e produtos.</h2><p>Uma trajetória que reúne engenharia de firmware, empreendedorismo tecnológico e formação em software e automação.</p></div></div><div class="cards"><article class="card"><div class="num">Indústria</div><h3>HYDAC Group · Firmware Engineer</h3><p>Desenvolvimento de software embarcado para aplicações industriais, com foco em firmware, controle, sensores e integração de tecnologias ISOBUS e CANopen.</p><div class="chips"><a class="chip" href="https://br.linkedin.com/in/alex-garefa" target="_blank" rel="noreferrer">Perfil no LinkedIn ↗</a></div></article><article class="card"><div class="num">Empreendedorismo</div><h3>SmartChild · Sócio fundador</h3><p>Atuação na frente mais técnica do negócio, contribuindo para as decisões de arquitetura e o desenvolvimento do produto.</p></article><article class="card"><div class="num">2014 — 2018</div><h3>Formação superior · UNORTE</h3><p>Centro Universitário do Norte de São Paulo, conforme <a href="https://br.linkedin.com/in/alex-garefa" target="_blank" rel="noreferrer">perfil profissional</a>.</p></article><article class="card"><div class="num">Curso</div><h3>Engenharia de Software Moderna</h3><p>Curso de formação complementar em engenharia de software.</p></article></div></div></section>
-    <section id="projetos"><div class="wrap"><div class="section-head"><div class="kicker">04 / Projetos e publicações</div><div><h2>Controle aplicado em hardware.</h2><p>Projetos de código, produtos e pesquisa que ligam modelagem, firmware, sensores e sistemas físicos.</p></div></div><div class="cards"><article class="card"><div class="num">01 / GitHub</div><h3>Controlador PID em C</h3><p>Módulo público com duas versões de controlador PID implementadas em linguagem C.</p><div class="chips"><span class="chip">C</span><span class="chip">Controle PID</span></div><div class="chips"><a class="chip" href="https://github.com/alexgarefa/pid_controller" target="_blank" rel="noreferrer">Ver repositório ↗</a></div></article><article class="card"><div class="num">02 / Produto</div><h3>SmartChild · cofundação técnica</h3><p>Como sócio fundador, respondo pela frente técnica do produto e contribuo para as decisões de arquitetura e desenvolvimento.</p><div class="chips"><span class="chip">Cofundador</span><span class="chip">Liderança técnica</span></div></article><article class="card"><div class="num">03 / Pesquisa · 2017–2020</div><h3>Robô móvel de equilíbrio dinâmico</h3><p>No CONIC 2017, “Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink”; em 2018, “Teste de controlador para um robô de equilíbrio dinâmico”. O projeto também virou capítulo da Atena em 2020, sobre interface Simulink, Arduino, sensores inerciais, LQR e filtro de Kalman. Coautores: Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo.</p><div class="chips"><span class="chip">Simulink</span><span class="chip">Arduino</span><span class="chip">LQR</span><span class="chip">Kalman</span></div><div class="chips"><a class="chip" href="https://conic-semesp.org.br/anais/anais-conic.php?ano=2017&amp;act=autores" target="_blank" rel="noreferrer">CONIC 2017 ↗</a><a class="chip" href="https://www.conic-semesp.org.br/anais/anais-conic.php?ano=2018&amp;act=autores" target="_blank" rel="noreferrer">CONIC 2018 ↗</a><a class="chip" href="https://atenaeditora.com.br/catalogo/post/desenvolvimento-de-uma-interface-para-estudo-em-controle-de-um-robo-movel-de-equilibrio-dinamico" target="_blank" rel="noreferrer">Capítulo Atena ↗</a></div></article></div></div></section>
-    <section class="dark" id="competencias"><div class="wrap"><div class="section-head"><div class="kicker">05 / Competências</div><div><h2>Conhecimento aplicado.</h2><p>Ferramentas, protocolos e práticas que conectam firmware, hardware e controle.</p></div></div><div class="skills"><article class="skill"><h3>Firmware & software</h3><p>C<br>Bibliotecas reutilizáveis<br>Configuração retentiva</p></article><article class="skill"><h3>Hardware & instrumentação</h3><p>HAL<br>Sensores e atuadores<br>TTControl</p></article><article class="skill"><h3>Controle & modelagem</h3><p>PID e LQR<br>Controle de taxa<br>Calibração</p></article><article class="skill"><h3>Redes & agricultura</h3><p>ISOBUS VT / TC / PCS / SCS<br>CANopen<br>Automação agrícola</p></article></div></div></section>
-    <section class="contact" id="contato"><div class="wrap"><div class="section-head"><div class="kicker">06 / Contato</div><div><h2>Vamos conversar?</h2><p>Fale comigo sobre firmware, integração, controle e tecnologia para máquinas agrícolas.</p></div></div><div class="contact-links"><a href="mailto:alex.garefa@outlook.com">alex.garefa@outlook.com ↗</a><a href="tel:+5517991000237">+55 (17) 99100-0237</a><a href="https://wa.me/5517991000237" target="_blank" rel="noreferrer">WhatsApp ↗</a><a href="https://br.linkedin.com/in/alex-garefa" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/alexgarefa" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></section>
-  </main><footer><div class="wrap"><span>© 2026 Alex Sandro Garefa</span><span>Portfólio profissional</span></div></footer>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">Firmware · Controle · Sistemas embarcados</div>
+          <h1>Alex Sandro<br><em>Garefa.</em></h1>
+          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da startup SmartChild. Desde 2016 desenvolvo firmware, bibliotecas e sistemas de controle para máquinas agrícolas e industriais.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a>
+            <a class="btn outline" href="#contato">Entre em contato</a>
+          </div>
+        </div>
+        <div class="hero-note">ISOBUS · J1939 · CANopen · TTControl · C/C++</div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">01 / Sobre mim</div>
+          <div>
+            <h2>Engenharia com responsabilidade até a entrega.</h2>
+            <p>Desenvolvo software embarcado e soluções de controle para sistemas que precisam ser claros, robustos e confiáveis em campo.</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Meu trabalho atravessa a aplicação e o hardware: desenho a arquitetura do software, construo bibliotecas reutilizáveis, integro sensores e redes e acompanho a lógica até o comportamento real da máquina.</p>
+            <p>Atuo com validação em laboratório, testes de fabricação (JIGA) e acompanhamento em campo, além de levantamento de requisitos e suporte técnico junto a clientes e equipes de aplicação.</p>
+          </div>
+          <div class="focus-list">
+            <div class="focus-item"><b>Como trabalho</b><span>Lealdade, responsabilidade e compromisso</span></div>
+            <div class="focus-item"><b>Especialidade</b><span>Firmware em C/C++, controle e integração</span></div>
+            <div class="focus-item"><b>Aplicação</b><span>Máquinas agrícolas e sistemas industriais</span></div>
+            <div class="focus-item"><b>Base</b><span>São José do Rio Preto, SP · Remoto</span></div>
+            <div class="focus-item"><b>Idiomas</b><span>Português (nativo) · Inglês (profissional)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="atuacao">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">02 / Atuação técnica</div>
+          <div>
+            <h2>Do sinal do sensor ao controle da máquina.</h2>
+            <p>Experiência prática em firmware, abstração de hardware, bibliotecas modulares e protocolos industriais e agrícolas.</p>
+          </div>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="num">01</div>
+            <h3>Firmware, HAL &amp; sensores</h3>
+            <p>Desenvolvimento em C/C++ de bibliotecas reutilizáveis, camadas HAL, filtragem de sensores (pressão, vazão, temperatura), memória retentiva e portabilidade entre plataformas.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">C / C++</span>
+                <span class="chip">HAL</span>
+                <span class="chip">FreeRTOS</span>
+                <span class="chip">EEPROM / FEE</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="num">02</div>
+            <h3>Controle &amp; automação</h3>
+            <p>Malhas fechadas PID para válvulas, motores e ponte H, calibração, rotinas de segurança, máquinas de estados e validação em laboratório, campo e JIGA de produção.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">PID</span>
+                <span class="chip">Calibração</span>
+                <span class="chip">PWM</span>
+                <span class="chip">Validação</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="num">03</div>
+            <h3>Redes, IHMs &amp; integração</h3>
+            <p>Arquitetura e diagnóstico envolvendo ECUs distribuídas, protocolos ISOBUS e J1939, telemetria sobre CAN e interfaces gráficas embarcadas com VT-Designer e Qt.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">ISOBUS</span>
+                <span class="chip">J1939</span>
+                <span class="chip">CANopen</span>
+                <span class="chip">VT-Designer / Qt</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trajetoria">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">03 / Experiência &amp; formação</div>
+          <div>
+            <h2>Construção de sistemas e produtos.</h2>
+            <p>Trajetória que conecta firmware para máquinas agrícolas e industriais, pesquisa em controle e formação em engenharia elétrica e software.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Jan 2024 — Atual
+              <span class="timeline-place">São Bernardo do Campo, SP · Remoto</span>
+            </div>
+            <div class="timeline-body">
+              <h3>HYDAC Group</h3>
+              <div class="timeline-role">Embedded Software Engineer</div>
+              <p>Firmware em C para módulos eletrônicos TTControl (TTC32 / TTC2000), com foco em ISOBUS, portabilidade de plataforma, bibliotecas reutilizáveis, HAL, controle PID, sensores (pressão, vazão e temperatura), EEPROM/FEE, telemetria sobre CAN/J1939, VT-Designer e validação em laboratório e campo.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Jan 2026 — Atual
+              <span class="timeline-place">Startup · Em fase inicial</span>
+            </div>
+            <div class="timeline-body">
+              <h3>SmartChild</h3>
+              <div class="timeline-role">Sócio fundador · Frente técnica</div>
+              <p>Startup em estruturação (ainda sem produto lançado), atuando nas decisões de arquitetura e na definição técnica inicial.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Fev 2021 — Dez 2023
+              <span class="timeline-place">Curitiba, PR · Híbrido</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Agres</h3>
+              <div class="timeline-role">Embedded Software Engineer</div>
+              <p>Desenvolvimento e manutenção de firmware para ECUs agrícolas (STM32 e NXP LPC) em C/C++ com FreeRTOS. Aplicações de pulverização e distribuição, comunicação IHM via CAN/J1939, firmware de validação em JIGA de fabricação, apoio em ISOBUS (ISO 11783) e organização com Git submodules.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Nov 2018 — Fev 2021
+              <span class="timeline-place">São José do Rio Preto, SP · Híbrido</span>
+            </div>
+            <div class="timeline-body">
+              <h3>AGTech agrotecnologia</h3>
+              <div class="timeline-role">Embedded Software Engineer</div>
+              <p>Firmware e software para ECUs Rexroth e IHMs STM32 usando C/C++ e Qt em Linux SoC. Controle PID de pressão, RPM e vazão, calibração de sensores, rotinas de segurança, integração via CAN/USART e drivers PWM/digitais para atuadores.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Jan 2017 — Dez 2018
+              <span class="timeline-place">São José do Rio Preto, SP</span>
+            </div>
+            <div class="timeline-body">
+              <h3>LER — Laboratório de Engenharia Robótica (UNORP)</h3>
+              <div class="timeline-role">Iniciação científica</div>
+              <p>Pesquisa em sistemas embarcados e controle de equilíbrio dinâmico com Arduino (ATmega) via geração de código no MATLAB/Simulink, sensores inerciais, ponte H e publicação de artigos no CONIC.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">
+              Ago 2014 — Nov 2018
+              <span class="timeline-place">São José do Rio Preto, SP</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Five Sytems — Engenharia de Sistemas Integrados</h3>
+              <div class="timeline-role">Projetista de instalações elétricas</div>
+              <p>Desenvolvimento de projetos elétricos, infraestrutura de lógica e telefonia, diagramas e sistemas de proteção contra descargas atmosféricas (AutoCAD).</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="timeline-note">Início de carreira: Técnico de TI na Genesys Informática (2013–2014) e Aprendiz SENAI — Eletricista de Manutenção na AGAVIC (2010–2011).</p>
+
+        <h3 class="subhead">Formação acadêmica e complementar</h3>
+        <div class="cards cards-2">
+          <article class="card">
+            <div class="num">2014 — 2018</div>
+            <h3>Engenharia Elétrica e Eletrônica</h3>
+            <p>Bacharelado — UNORTE, Centro Universitário do Norte de São Paulo.</p>
+          </article>
+          <article class="card">
+            <div class="num">UFMG</div>
+            <h3>Engenharia de Software Moderna</h3>
+            <p>Formação complementar em engenharia de software pela Universidade Federal de Minas Gerais.</p>
+          </article>
+          <article class="card">
+            <div class="num">2010 — 2011</div>
+            <h3>Eletricista de Manutenção</h3>
+            <p>Aprendizagem Industrial — SENAI Antonio Devisate.</p>
+          </article>
+          <article class="card">
+            <div class="num">Curso técnico</div>
+            <h3>Iniciação à Robótica</h3>
+            <p>SENAI Antonio Devisate — fundamentos de robótica e sistemas de controle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="projetos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">04 / Projetos e publicações</div>
+          <div>
+            <h2>Controle aplicado em hardware.</h2>
+            <p>Código aberto, iniciativa empreendedora e pesquisa acadêmica ligando modelagem, firmware, sensores e sistemas físicos.</p>
+          </div>
+        </div>
+        <div class="cards cards-2">
+          <article class="card">
+            <div class="num">01 / GitHub</div>
+            <h3>Controlador PID em C</h3>
+            <p>Módulo público com duas versões de controlador PID implementadas em linguagem C.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">C</span>
+                <span class="chip">Controle PID</span>
+              </div>
+              <div class="chips">
+                <a class="chip" href="https://github.com/alexgarefa/pid_controller" target="_blank" rel="noreferrer">Ver repositório ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="num">02 / Startup · Jan 2026</div>
+            <h3>SmartChild · cofundação técnica</h3>
+            <p>Startup em fase inicial, ainda sem produto lançado. Atuo como sócio fundador na frente técnica e nas decisões de arquitetura.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">Cofundador</span>
+                <span class="chip">Arquitetura</span>
+                <span class="chip">Em estruturação</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card span-2">
+            <div class="num">03 / Pesquisa · 2017–2020</div>
+            <h3>Robô móvel de equilíbrio dinâmico</h3>
+            <p>No CONIC 2017, “Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink”; em 2018, “Teste de controlador para um robô de equilíbrio dinâmico”. O trabalho também deu origem a um capítulo publicado pela Atena Editora em 2020, abordando interface Simulink, Arduino, sensores inerciais, controle LQR e filtro de Kalman. Coautores: Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora e Flavio Eduardo Tapparo.</p>
+            <div class="card-meta">
+              <div class="chips">
+                <span class="chip">MATLAB / Simulink</span>
+                <span class="chip">Arduino</span>
+                <span class="chip">LQR</span>
+                <span class="chip">Kalman</span>
+              </div>
+              <div class="chips">
+                <a class="chip" href="https://conic-semesp.org.br/anais/anais-conic.php?ano=2017&amp;act=autores" target="_blank" rel="noreferrer">CONIC 2017 ↗</a>
+                <a class="chip" href="https://www.conic-semesp.org.br/anais/anais-conic.php?ano=2018&amp;act=autores" target="_blank" rel="noreferrer">CONIC 2018 ↗</a>
+                <a class="chip" href="https://atenaeditora.com.br/catalogo/post/desenvolvimento-de-uma-interface-para-estudo-em-controle-de-um-robo-movel-de-equilibrio-dinamico" target="_blank" rel="noreferrer">Capítulo Atena ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">05 / Competências</div>
+          <div>
+            <h2>Conhecimento aplicado.</h2>
+            <p>Linguagens, plataformas, protocolos e práticas que conectam firmware, hardware e controle.</p>
+          </div>
+        </div>
+        <div class="skills">
+          <article class="skill">
+            <h3>Firmware &amp; software</h3>
+            <p>Embedded C · C++ (OOP)<br>FreeRTOS · Linux SoC<br>Python · CMake<br>Git (submodules) · SQL</p>
+          </article>
+          <article class="skill">
+            <h3>Hardware &amp; validação</h3>
+            <p>TTControl (TTC32 / TTC2000)<br>STM32 · NXP LPC · Rexroth<br>HAL · EEPROM / FEE<br>JIGA · Lab &amp; campo</p>
+          </article>
+          <article class="skill">
+            <h3>Controle &amp; modelagem</h3>
+            <p>PID em malha fechada<br>Espaço de estados · LQR<br>Filtro de Kalman · Calibração<br>MATLAB / Simulink</p>
+          </article>
+          <article class="skill">
+            <h3>Redes, IHMs &amp; CAD</h3>
+            <p>ISOBUS (VT / TC / PCS / SCS)<br>J1939 · CANopen · CAN<br>UART / USART · I2C · SPI<br>VT-Designer · Qt / QML · AutoCAD</p>
+          </article>
+        </div>
+        <div class="skills-extra">
+          <span><b>Idiomas:</b> Português (nativo) · Inglês (profissional)</span>
+          <span><b>Avaliações aprovadas no LinkedIn:</b> C · C++ · Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">06 / Contato</div>
+          <div>
+            <h2>Vamos conversar?</h2>
+            <p>Fale comigo sobre firmware, integração, controle e tecnologia para máquinas agrícolas e industriais.</p>
+          </div>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:alex.garefa@outlook.com">alex.garefa@outlook.com ↗</a>
+          <a href="tel:+5517991000237">+55 (17) 99100-0237</a>
+          <a href="https://wa.me/5517991000237" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+          <a href="https://www.linkedin.com/in/alex-garefa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/alexgarefa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Alex Sandro Garefa</span>
+      <span>Portfólio profissional</span>
+    </div>
+  </footer>
 </body>
 </html>
-

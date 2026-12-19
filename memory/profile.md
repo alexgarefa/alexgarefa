@@ -75,19 +75,21 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **GENESYS Informática** — Técnico de TI (Ago 2013 – Ago 2014, Monte Aprazível, SP).
 - **AGAVIC** — Aprendiz SENAI, Eletricista de Manutenção (Jan 2010 – Dez 2011).
 
-### 7. SmartChild *(consta no portfólio atual, ausente no LinkedIn)*
-- Sócio fundador / atuação técnica em arquitetura e desenvolvimento de produto. *(Confirmar período e descrição pública desejada.)*
+### 7. SmartChild — startup
+- **Período:** Jan 2026 – Atual
+- **Papel:** Sócio fundador / frente técnica
+- **Status:** startup em fase inicial (**ainda sem produto lançado**). Contribuindo para decisões de arquitetura e estruturação técnica. *(Confirmado pelo usuário em 2026-12-18.)*
 
 ## Formação Acadêmica
 
 - **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`).
+- **UFMG — Engenharia de Software Moderna:** curso de formação complementar *(destaque importante, confirmado pelo usuário em 2026-12-18; ano não informado)*.
 - **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`).
 - **SENAI - Antonio Devisate:** Curso de Iniciação à Robótica.
 - **PREPARA Cursos Profissionalizantes:** Montagem e Manutenção de Computadores.
-- **Engenharia de Software Moderna:** curso complementar *(consta no `public/index.html`, confirmar instituição/ano se desejar detalhar)*.
 
-### Achados públicos pendentes de confirmação
-- **UFV (CEAD):** nome consta em lista pública de selecionados para *Automação e Controle de Processos Agrícolas e Industriais* — confirmar se cursou/concluiu e datas antes de incluir no site.
+### Decisões de exclusão
+- **UFV (CEAD) — *Automação e Controle de Processos Agrícolas e Industriais*:** **não incluir** no portfólio (cursou apenas metade e não concluiu; confirmado pelo usuário em 2026-12-18).
 
 ## Projetos e Publicações
 
