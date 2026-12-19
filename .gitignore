@@ -1,0 +1,18 @@
+# SO e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporários e backups
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Segredos / dados locais que nunca devem ir ao Git
+.env
+.env.*
+auth.json
+*.pdf

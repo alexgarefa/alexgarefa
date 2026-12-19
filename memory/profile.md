@@ -1,0 +1,107 @@
+# Perfil Profissional (Fonte de Verdade)
+
+Fatos confirmados usados para manter o portfólio em `public/index.html`.
+**Fontes:** `public/index.html` atual, LinkedIn (`https://www.linkedin.com/in/alex-garefa/`, lido em 2026-12-18) e buscas públicas verificadas.
+
+> Regra: nunca adicionar aqui informações confidenciais da HYDAC, credenciais, ou dados ainda não confirmados.
+
+## Identidade
+
+- **Nome completo:** Alex Sandro Garefa
+- **Localização:** São José do Rio Preto, SP, Brasil
+- **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
+- **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
+- **Links oficiais:**
+  - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
+  - GitHub: `https://github.com/alexgarefa`
+  - E-mail pessoal: `alex.garefa@outlook.com`
+  - Telefone / WhatsApp: `+55 (17) 99100-0237`
+
+## Idiomas
+
+- **Português:** nativo / bilíngue
+- **Inglês:** proficiência profissional
+
+## Experiência Profissional (LinkedIn)
+
+### 1. HYDAC Group — Embedded Software Engineer
+- **Período:** Jan 2024 – Atual · Tempo integral
+- **Local:** São Bernardo do Campo, SP · Remoto
+- **Escopo público (LinkedIn):**
+  - Desenvolvimento de firmware em C para módulos eletrônicos **TTControl** (`TTC32` / `TTC2000`), com foco em sistemas **ISOBUS** e portabilidade de plataforma.
+  - Bibliotecas reutilizáveis, camadas de abstração de hardware (HAL) e arquitetura modular.
+  - Controle em malha fechada (PID) para atuadores (válvulas, ponte H, motores).
+  - Aquisição e filtragem de sensores de pressão, vazão e temperatura.
+  - Armazenamento persistente de parâmetros (`EEPROM` / `FEE`).
+  - Protocolo proprietário de telemetria sobre CAN (baseado em `J1939`).
+  - Interfaces gráficas e lógica orientada a eventos com **VT-Designer** (`ISOBUS VT Client`).
+  - Lógica de controle para implementos agrícolas e sistemas multioperação; integração de ECUs distribuídas via CAN.
+  - Testes e validação em laboratório e em campo; levantamento de requisitos e suporte pós-entrega.
+
+### 2. Agres — Embedded Software Engineer
+- **Período:** Fev 2021 – Dez 2023 · Tempo integral
+- **Local:** Curitiba, PR · Híbrido
+- **Escopo público (LinkedIn):**
+  - Firmware e manutenção de ECUs agrícolas (**STM32** e **NXP LPC**) em C/C++ com **FreeRTOS**.
+  - Aplicações de pulverização e distribuição (parâmetros, alertas, sintonia PID e comunicação IHM via CAN/J1939).
+  - Firmware de validação para testes de fabricação de ECUs via **JIGA** (EEPROM I2C, ponte H SPI, oscilador externo, I/Os digitais/analógicas, CAN) com máquina de estados.
+  - Evolução de bibliotecas internas (estruturas de dados, utilitários matemáticos, HAL).
+  - Apoio em funcionalidades **ISOBUS (ISO 11783)** e gerenciamento de subprojetos com **Git submodules**.
+
+### 3. AGTech agrotecnologia — Embedded Software Engineer
+- **Período:** Nov 2018 – Fev 2021 · Tempo integral
+- **Local:** São José do Rio Preto, SP · Híbrido
+- **Escopo público (LinkedIn):**
+  - Firmware e software para ECUs **Rexroth** e IHMs baseadas em **STM32**, usando C e C++ com **Qt** em **Linux SoC**.
+  - Controle em malha fechada (PID) de pressão, RPM e vazão, com rotinas de calibração.
+  - Mecanismos de segurança (desligamento e alertas) e automação sequencial / máquinas de estados.
+  - Integração via CAN e USART; aquisição de sensores digitais/analógicos; drivers digitais e PWM para válvulas, motores, pistões e alarmes.
+
+### 4. Laboratório de Engenharia Robótica (LER) — UNORP — Iniciação Científica
+- **Período:** Jan 2017 – Dez 2018
+- **Local:** São José do Rio Preto, SP
+- **Escopo:**
+  - Firmware para Arduino ATmega com geração automática de código via MATLAB/Simulink.
+  - Controle de equilíbrio dinâmico em espaço de estados (LQR / filtro de Kalman).
+  - Interface com sensores inerciais (acelerômetro e giroscópio) e ponte H para motores DC.
+  - Artigos anexados no LinkedIn: `trabalho-1000025433.pdf` (Conic 2017) e `trabalho-1000002412.pdf` (Conic 2018).
+
+### 5. Five Sytems — Engenharia de Sistemas Integrados — Projetista de Instalações Elétricas *(grafia conforme LinkedIn)*
+- **Período:** Ago 2014 – Nov 2018
+- **Local:** São José do Rio Preto, SP
+- **Escopo:** projetos elétricos, lógica e telefonia, diagramas e SPDA (AutoCAD).
+
+### 6. Experiências anteriores
+- **GENESYS Informática** — Técnico de TI (Ago 2013 – Ago 2014, Monte Aprazível, SP).
+- **AGAVIC** — Aprendiz SENAI, Eletricista de Manutenção (Jan 2010 – Dez 2011).
+
+### 7. SmartChild *(consta no portfólio atual, ausente no LinkedIn)*
+- Sócio fundador / atuação técnica em arquitetura e desenvolvimento de produto. *(Confirmar período e descrição pública desejada.)*
+
+## Formação Acadêmica
+
+- **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`).
+- **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`).
+- **SENAI - Antonio Devisate:** Curso de Iniciação à Robótica.
+- **PREPARA Cursos Profissionalizantes:** Montagem e Manutenção de Computadores.
+- **Engenharia de Software Moderna:** curso complementar *(consta no `public/index.html`, confirmar instituição/ano se desejar detalhar)*.
+
+### Achados públicos pendentes de confirmação
+- **UFV (CEAD):** nome consta em lista pública de selecionados para *Automação e Controle de Processos Agrícolas e Industriais* — confirmar se cursou/concluiu e datas antes de incluir no site.
+
+## Projetos e Publicações
+
+- **Controlador PID em C (GitHub):** `https://github.com/alexgarefa/pid_controller` — módulo público com duas versões de controlador PID em C.
+- **CONIC-Semesp 2017 (Vol. 5):** *"Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink"*.
+- **CONIC-Semesp 2018 (Vol. 6):** *"Teste de controlador para um robô de equilíbrio dinâmico"*.
+- **Capítulo de livro — Atena Editora (2020):** `https://atenaeditora.com.br/catalogo/post/desenvolvimento-de-uma-interface-para-estudo-em-controle-de-um-robo-movel-de-equilibrio-dinamico`
+  - Coautores listados no site atual: Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora *(conferir grafia `Luiz Antônio Bássora`)* e Flavio Eduardo Tapparo.
+
+## Stack e Competências Técnicas
+
+- **Linguagens & build:** Embedded C, C++ (OOP), Python, CMake, Git (com submodules), SQL
+- **RTOS & plataformas:** FreeRTOS, Linux SoC, TTControl (`TTC32` / `TTC2000`), STM32, NXP LPC, Rexroth, Arduino
+- **Protocolos & redes:** ISOBUS (`ISO 11783`, VT / TC / PCS / SCS), J1939, CAN, CANopen, UART/USART, I2C, SPI
+- **Controle & modelagem:** PID, espaço de estados / LQR, filtro de Kalman, calibração, máquinas de estados, MATLAB/Simulink
+- **GUI & engenharia:** VT-Designer, Qt Creator / Qt Quick QML, AutoCAD, HAL, EEPROM / FEE, validação em lab/campo/JIGA
+- **Avaliações de competência aprovadas no LinkedIn:** C, C++, Git
