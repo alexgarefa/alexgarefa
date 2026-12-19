@@ -4,17 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10231d">
-  <meta name="description" content="Alex Sandro Garefa — engenheiro de software embarcado, firmware em C/C++, controle em malha fechada e sistemas para máquinas agrícolas e industriais.">
+  <meta name="description" content="Alex Sandro Garefa — engenheiro de software embarcado. Firmware em C/C++, controle em malha fechada e ISOBUS para automação de máquinas agrícolas e industriais.">
+  <meta name="author" content="Alex Sandro Garefa">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Alex Sandro Garefa — Firmware & Controle">
-  <meta property="og:description" content="Engenheiro de software embarcado na HYDAC e cofundador técnico da SmartChild. Firmware em C/C++, ISOBUS, J1939, FreeRTOS, TTControl e controle aplicado.">
+  <meta property="og:site_name" content="Alex Sandro Garefa">
+  <meta property="og:title" content="Alex Sandro Garefa — Firmware, Controle &amp; ISOBUS">
+  <meta property="og:description" content="Firmware em C/C++, controle em malha fechada e ISOBUS para automação de máquinas agrícolas e industriais. Engenheiro de software embarcado na HYDAC e cofundador técnico da SmartChild.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Card de apresentação de Alex Sandro Garefa com o tema firmware, controle e ISOBUS.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Sandro Garefa — Firmware, Controle &amp; ISOBUS">
+  <meta name="twitter:description" content="Firmware em C/C++, controle em malha fechada e ISOBUS para automação de máquinas agrícolas e industriais.">
+  <meta name="twitter:image" content="og-image.png">
+  <meta name="twitter:image:alt" content="Card de apresentação de Alex Sandro Garefa com o tema firmware, controle e ISOBUS.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2310231d'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23f5f6f1'%3Ea%3Ctspan fill='%23c8f169'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
-  <title>Alex Sandro Garefa — Firmware &amp; Controle</title>
+  <title>Alex Sandro Garefa — Firmware, Controle &amp; ISOBUS</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Sandro Garefa",
+    "jobTitle": "Embedded Software Engineer",
+    "description": "Engenheiro de software embarcado com foco em firmware em C/C++, controle em malha fechada, ISOBUS e automação de máquinas agrícolas e industriais.",
+    "email": "mailto:alex.garefa@outlook.com",
+    "telephone": "+55-17-99100-0237",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São José do Rio Preto",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "knowsAbout": [
+      "Embedded C",
+      "C++",
+      "Firmware",
+      "Controle PID",
+      "ISOBUS (ISO 11783)",
+      "J1939",
+      "CAN",
+      "FreeRTOS",
+      "Automação de máquinas",
+      "TTControl"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "HYDAC"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "UNORTE — Centro Universitário do Norte de São Paulo"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Federal de Minas Gerais (UFMG)"
+      }
+    ],
+    "sameAs": [
+      "https://github.com/alexgarefa",
+      "https://www.linkedin.com/in/alex-garefa/"
+    ]
+  }
+  </script>
   <style>
     :root {
       --ink: #10231d;
-      --muted: #67736d;
+      --muted: #5a6660;
       --paper: #f5f6f1;
       --surface: #e9ede5;
       --white: #fff;
@@ -40,6 +98,24 @@
     a:focus-visible {
       outline: 2px solid var(--green);
       outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 10;
+      background: var(--green);
+      color: var(--deep);
+      padding: 12px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip:focus {
+      left: 16px;
+      top: 16px;
     }
 
     .wrap {
@@ -242,7 +318,7 @@
 
     .kicker {
       font-size: 12px;
-      color: #66863d;
+      color: #4f6b2e;
       letter-spacing: 0.14em;
       font-weight: 750;
       text-transform: uppercase;
@@ -319,7 +395,7 @@
 
     .card .num {
       font: italic 18px var(--serif);
-      color: #66863d;
+      color: #4f6b2e;
     }
 
     .card h3 {
@@ -428,7 +504,7 @@
     .subhead {
       margin: 56px 0 20px;
       font-size: 12px;
-      color: #66863d;
+      color: #4f6b2e;
       letter-spacing: 0.14em;
       font-weight: 750;
       text-transform: uppercase;
@@ -570,9 +646,20 @@
 
       footer .wrap { flex-direction: column; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
   </style>
 </head>
 <body>
+  <a class="skip" href="#sobre">Pular para o conteúdo</a>
   <header>
     <div class="wrap nav">
       <a class="logo" href="#inicio" aria-label="Alex, início">alex<span>.</span></a>
@@ -608,16 +695,16 @@
           <circle cx="420" cy="365" r="3" fill="#c8f169" fill-opacity="0.35"/>
         </svg>
         <div class="hero-content">
-          <div class="eyebrow">Embedded C/C++ · Engenharia de Software Moderna · Controle</div>
+          <div class="eyebrow">Embedded C/C++ · Controle · ISOBUS · Automação de máquinas</div>
           <h1>Alex Sandro<br><em>Garefa.</em></h1>
-          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da startup SmartChild. Uno boas práticas de engenharia de software moderna, controle em malha fechada e IA aplicada para construir sistemas robustos — da bancada ao campo.</p>
+          <p>Engenheiro de software embarcado na HYDAC e cofundador técnico da SmartChild. Meu ofício é firmware em C/C++, controle em malha fechada e ISOBUS aplicados à automação de máquinas — com uma trajetória que passou por elétrica, pesquisa e indústria antes de chegar ao código.</p>
           <div class="actions">
             <a class="btn primary" href="#projetos">Conheça meu trabalho <span>↘</span></a>
             <a class="btn outline" href="#contato">Entre em contato</a>
           </div>
           <div class="hero-pillars">
             <div class="hero-pillar"><b>Desde 2016</b><span>Firmware em sistemas embarcados</span></div>
-            <div class="hero-pillar"><b>Software moderno</b><span>Arquitetura modular e portável</span></div>
+            <div class="hero-pillar"><b>Foco</b><span>Firmware, controle e ISOBUS</span></div>
             <div class="hero-pillar"><b>Lab ao campo</b><span>Validação e entrega real</span></div>
           </div>
         </div>
@@ -636,14 +723,14 @@
         </div>
         <div class="about-grid">
           <div class="about-copy">
-            <p>Comecei na base — aprendendo elétrica de manutenção e robótica no SENAI — passei por projetos elétricos e pesquisa em controle, e levei essa visão prática para o software embarcado em máquinas agrícolas e industriais.</p>
-            <p>Aplico boas práticas de engenharia de software moderna no firmware: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas e versionamento organizado. Acompanho o código até o comportamento real da máquina, com validação em laboratório, JIGA de produção e campo.</p>
+            <p>Comecei na base, aprendendo elétrica de manutenção e robótica no SENAI, passei por projetos elétricos e pesquisa em controle, e levei essa visão prática para o software embarcado em máquinas agrícolas e industriais. Passei por muitas áreas e tecnologias; o que virou ofício foi firmware, controle, ISOBUS e automação de máquinas.</p>
+            <p>No firmware, procuro aplicar boas práticas de engenharia de software: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas e versionamento organizado. Acompanho o código até o comportamento real da máquina, com validação em laboratório, JIGA de produção e campo.</p>
           </div>
           <div class="focus-list">
             <div class="focus-item"><b>Como trabalho</b><span>Lealdade, responsabilidade e compromisso</span></div>
-            <div class="focus-item"><b>Método</b><span>Engenharia de software moderna no embarcado</span></div>
+            <div class="focus-item"><b>Método</b><span>Boas práticas de software no embarcado</span></div>
             <div class="focus-item"><b>Construção</b><span>Código claro, modular, testável e portável</span></div>
-            <div class="focus-item"><b>Evolução</b><span>IA aplicada à construção de sistemas</span></div>
+            <div class="focus-item"><b>Ferramentas</b><span>IA como apoio no desenvolvimento</span></div>
             <div class="focus-item"><b>Base</b><span>São José do Rio Preto, SP · Remoto</span></div>
             <div class="focus-item"><b>Idiomas</b><span>Português (nativo) · Inglês (profissional)</span></div>
           </div>
@@ -657,7 +744,7 @@
           <div class="kicker">02 / Atuação técnica</div>
           <div>
             <h2>Do sinal do sensor ao controle da máquina.</h2>
-            <p>Experiência prática em firmware, abstração de hardware, bibliotecas modulares e protocolos industriais e agrícolas.</p>
+            <p>Experiência prática em firmware, automação de máquinas, abstração de hardware, bibliotecas modulares e protocolos industriais e agrícolas.</p>
           </div>
         </div>
         <div class="cards">
@@ -769,7 +856,7 @@
               <span class="timeline-place">São José do Rio Preto, SP</span>
             </div>
             <div class="timeline-body">
-              <h3>LER — Laboratório de Engenharia Robótica (UNORP)</h3>
+              <h3>LER — Laboratório de Engenharia Robótica (UNORP, atual UNORTE)</h3>
               <div class="timeline-role">Iniciação científica</div>
               <p>Pesquisa em sistemas embarcados e controle de equilíbrio dinâmico com Arduino (ATmega) via geração de código no MATLAB/Simulink, sensores inerciais, ponte H e publicação de artigos no CONIC.</p>
             </div>
@@ -904,9 +991,10 @@
           </article>
         </div>
         <div class="skills-extra">
+          <span><b>Foco principal:</b> Firmware em C/C++ · Controle em malha fechada · ISOBUS · Automação de máquinas</span>
           <span><b>Idiomas:</b> Português (nativo) · Inglês (profissional)</span>
           <span><b>Avaliações aprovadas no LinkedIn:</b> C · C++ · Git</span>
-          <span><b>IA aplicada:</b> Uso ativo no desenvolvimento e na construção de sistemas</span>
+          <span><b>IA no dia a dia:</b> Uso como apoio no desenvolvimento</span>
         </div>
       </div>
     </section>

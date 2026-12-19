@@ -12,10 +12,11 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Headline (LinkedIn):** Embedded Software Engineer @ Hydac Brasil | Embedded C specialist
 - **Experiência em firmware:** desde 2016 (sistemas embarcados industriais e automotivos/agrícolas)
 - **Identidade profissional (confirmada pelo usuário):**
-  - Aplica **boas práticas de Engenharia de Software Moderna** (UFMG) ao desenvolvimento embarcado: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas, versionamento com Git submodules e validação estruturada.
+  - **Foco / ofício (confirmado pelo usuário em 2026-12-18):** **firmware (C/C++)**, **controle em malha fechada**, **ISOBUS** e **automação de máquinas**. A passagem por várias áreas e tecnologias (elétrica, pesquisa, indústria, Qt, MATLAB etc.) é bagagem — **não** apresentar como domínio/expertise central.
+  - Procura aplicar **boas práticas de Engenharia de Software Moderna** (UFMG) ao desenvolvimento embarcado: arquitetura modular, bibliotecas reutilizáveis, abstração de hardware (HAL), portabilidade entre plataformas, versionamento com Git submodules e validação estruturada.
   - Perfil prático e mão na massa, com base técnica desde o SENAI (eletricista de manutenção e robótica) até pesquisa em controle e produtos reais de agro/indústria.
   - Valores centrais: **lealdade, responsabilidade e compromisso** até a entrega (do laboratório ao campo).
-  - Uso ativo de **IA** na construção de sistemas modernos (além de firmware e controle, também estruturando hardware, código, app e site na startup SmartChild).
+  - Uso de **IA** como apoio no desenvolvimento (além de firmware e controle, também estruturando hardware, código, app e site na startup SmartChild).
 - **Links oficiais:**
   - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
   - GitHub: `https://github.com/alexgarefa`
@@ -91,7 +92,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 
 ## Formação Acadêmica
 
-- **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`).
+- **UNORTE — Centro Universitário do Norte de São Paulo:** Bacharelado em Engenharia Elétrica e Eletrônica (`2014 – 2018`). Instituição conhecida à época como **UNORP** (renomeada para UNORTE; mesma instituição em São José do Rio Preto — Rua Ipiranga, 3460). O site usa "UNORP, atual UNORTE" no LER e "UNORTE" na formação.
 - **UFMG — Engenharia de Software Moderna:** curso de formação complementar realizado durante o período na Agres (`2021 – 2023`; *destaque importante, confirmado pelo usuário em 2026-12-18; ano exato não especificado*).
 - **Vector — Curso de J1939 e ISOBUS:** realizado durante o período na Agres/Tecomec (`2021 – 2023`; *confirmado pelo usuário em 2026-12-18; ano exato não especificado*).
 - **SENAI - Antonio Devisate:** Aprendizagem Industrial — Eletricista de Manutenção (`2010 – 2011`), incluindo **Iniciação à Robótica** dentro do próprio SENAI. *(Confirmado pelo usuário em 2026-12-18.)*
@@ -106,7 +107,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **CONIC-Semesp 2017 (Vol. 5):** *"Interface para aplicação de técnicas de controle em robô de equilíbrio dinâmico via MATLAB/Simulink"*.
 - **CONIC-Semesp 2018 (Vol. 6):** *"Teste de controlador para um robô de equilíbrio dinâmico"*.
 - **Capítulo de livro — Atena Editora (2020):** `https://atenaeditora.com.br/catalogo/post/desenvolvimento-de-uma-interface-para-estudo-em-controle-de-um-robo-movel-de-equilibrio-dinamico`
-  - Coautores listados no site atual: Guylherme Emmanuel Tagliaferro de Queiroz, Luis Antonio Bassora *(conferir grafia `Luiz Antônio Bássora`)* e Flavio Eduardo Tapparo.
+  - Coautores: Guylherme Emmanuel Tagliaferro de Queiroz, **Luis Antonio Bassora** (grafia oficial confirmada na página da Atena Editora em 2026-12-18) e Flavio Eduardo Tapparo.
 
 ## Stack e Competências Técnicas
 

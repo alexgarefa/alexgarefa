@@ -14,6 +14,15 @@ Registro vivo das decisões tomadas neste projeto.
   - **SmartChild:** entrada em jan/2026 como cofundador/frente técnica; startup ainda sem produto lançado.
   - **UFMG — Engenharia de Software Moderna:** manter com destaque (instituição confirmada: UFMG).
   - **UFV (CEAD):** não incluir no portfólio (não concluído).
+- **2026-12-18 — Posicionamento focado (instrução direta do usuário):** não forçar domínio sobre todas as áreas. O ofício é **firmware (C/C++), controle em malha fechada, ISOBUS e automação de máquinas**; a passagem por elétrica, pesquisa, indústria, Qt, MATLAB etc. entra como bagagem prática, não como expertise. Site ajustado (eyebrow, Hero, Sobre, foco das Competências, `og:image`) e dados estruturados alinhados.
+- **2026-12-18 — Card Open Graph próprio:** `public/og-image.png` (1200×630, ~94 KB) gerado com PowerShell + `System.Drawing` (sem dependência no site), paleta e tipografia do site, motivo de resposta ao degrau. Meta tags `og:image*` e `twitter:*` usam caminho relativo `og-image.png` — funciona quando o domínio não é conhecido; trocar por URL absoluta quando o domínio público for definido.
+- **2026-12-18 — Dados estruturados:** JSON-LD `Person` (schema.org) no `<head>` com cargo, foco (`knowsAbout`), formação (UNORTE, UFMG), `sameAs` (GitHub, LinkedIn), `worksFor` (HYDAC) e contato.
+- **2026-12-18 — Fonte `Inter`:** mantida apenas como preferência opcional no stack; vale o fallback de sistema (`Segoe UI`, etc.). Sem request ao Google Fonts (privacidade, zero dependência externa, sem CLS).
+- **2026-12-18 — E-mail e telefone:** mantidos em texto plano no HTML (contato profissional intencional). Se quiser, ativar o *Email Address Obfuscation* no painel da Cloudflare sem alterar código.
+- **2026-12-18 — Grafia e instituição confirmadas em fonte oficial:**
+  - Coautor: **Luis Antonio Bassora** (confirmado na página da Atena Editora, 2020).
+  - **UNORP → atual UNORTE** (mesma instituição, Rua Ipiranga 3460, São José do Rio Preto). Site usa "UNORP, atual UNORTE" no LER e "UNORTE" na formação.
+- **2026-12-18 — Acessibilidade e básicos:** skip link "Pular para o conteúdo", `@media (prefers-reduced-motion: reduce)` e `public/robots.txt` liberando tudo.
 
 ## Pontos de melhoria mapeados (backlog)
 
@@ -24,6 +33,11 @@ Registro vivo das decisões tomadas neste projeto.
 - [x] Remover CSS órfão `.event`.
 - [x] Estilizar `a.chip` com `text-decoration: none` e `:hover`.
 - [x] Adicionar favicon SVG inline e meta tags Open Graph (`og:title`, `og:description`, `og:type`, `og:locale`).
-- [ ] Conferir se a fonte `Inter` deve ser carregada (Google Fonts) ou mantida como fallback de sistema.
-- [ ] Revisar se telefone pessoal e e-mail ficam em texto plano no HTML (ou usar ofuscação de e-mail na Cloudflare).
-- [ ] Conferir grafia do coautor `Luis Antonio Bassora` vs `Luiz Antônio Bássora` e menção `UNORTE` vs `UNORP` na publicação CONIC/Atena.
+- [x] Fonte `Inter`: mantida como fallback opcional no stack de sistema (sem Google Fonts).
+- [x] E-mail e telefone: mantidos em texto plano (contato intencional; ofuscação fica como opção no painel da Cloudflare).
+- [x] Grafia do coautor confirmada (`Luis Antonio Bassora`) e UNORP/UNORTE esclarecido (mesma instituição, nome atual UNORTE).
+- [x] `og:image` próprio (`public/og-image.png`), `twitter:card`, `og:site_name`, JSON-LD `Person`, skip link, `prefers-reduced-motion`, `robots.txt`.
+- [x] Posicionamento ajustado: foco em firmware, controle, ISOBUS e automação de máquinas.
+- [ ] Confirmar o domínio público do Cloudflare Pages e então adicionar `og:url`, `canonical`, `sitemap.xml` e usar URL absoluta em `og:image` / `twitter:image`.
+- [ ] Confirmar se o deploy no Cloudflare Pages está ativo (nenhum `*.pages.dev` testado resolveu em 2026-12-18).
+- [ ] (Opcional) Ativar Email Address Obfuscation no painel da Cloudflare.

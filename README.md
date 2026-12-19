@@ -15,7 +15,9 @@ Repositório **privado** que guarda o site estático do portfólio pessoal, a me
 │       ├── update-portfolio/SKILL.md   # Runbook para atualizar o site
 │       └── review-deploy/SKILL.md      # Checklist pré-deploy
 └── public/
-    └── index.html                      # Único diretório publicado no Cloudflare Pages
+    ├── index.html                      # Página do portfólio (Cloudflare Pages)
+    ├── og-image.png                    # Card de compartilhamento (1200×630)
+    └── robots.txt                      # Indexação liberada
 ```
 
 ## Deploy (Cloudflare Pages)
