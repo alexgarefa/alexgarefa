@@ -17,7 +17,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
   - Perfil prático e mão na massa, com base técnica desde o SENAI (eletricista de manutenção e robótica) até pesquisa em controle e produtos reais de agro/indústria.
   - Valores centrais: **responsabilidade e compromisso** até a entrega (do laboratório ao campo). *(Pedido do usuário em 2026-12-18: não usar "lealdade" no site.)*
   - **Gosto por trabalhar com software modular** *(confirmado pelo usuário em 2026-12-19: "GOSTO DE TRABALHA COM SOFTWARE MODULAR")* — preferência pessoal refletida no Sobre.
-  - **Trajetória de aprendizado (confirmada pelo usuário em 2026-12-19):** aprendeu **controle** no laboratório de robótica (LER); **primeiro contato com automação agrícola** na AGTech; aprendeu mais sobre **construção de firmware e software** e aprendeu **ISOBUS** na Agres; na HYDAC aprofundou **ISOBUS** e aprendeu **CANopen**.
+  - **Trajetória de aprendizado (confirmada pelo usuário em 2026-12-19):** aprendeu **controle** no laboratório de robótica (LER); **primeiro contato com automação agrícola, eletrônica e IHMs** na AGTech; aprendeu mais sobre **construção de firmware e software** e aprendeu **ISOBUS** na Agres; na HYDAC aprofundou **ISOBUS** e aprendeu **CANopen**.
   - Uso de **IA** para construir sistemas — no desenvolvimento de firmware e também na estruturação de hardware, firmware com IoT e BLE, aplicativo e site na SmartChild. *(Confirmado pelo usuário em 2026-12-18: "hoje eu uso IA pra construir sistemas".)*
 - **Links oficiais:**
   - LinkedIn: `https://www.linkedin.com/in/alex-garefa/`
@@ -68,7 +68,7 @@ Fatos confirmados usados para manter o portfólio em `public/index.html`.
 - **Período:** Nov 2018 – Fev 2021 · Tempo integral
 - **Local:** São José do Rio Preto, SP · Majoritário presencial *(atualizado pelo usuário em 2026-12-18)*
 - **Escopo público (LinkedIn):**
-  - **Primeiro contato com automação agrícola** *(confirmado pelo usuário em 2026-12-19)*.
+  - **Primeiro contato com automação agrícola, eletrônica e IHMs** *(confirmado pelo usuário em 2026-12-19)*.
   - Firmware e software para ECUs **Rexroth (Bosch Rexroth)** e **TTControl** e IHMs baseadas em **STM32**, usando C e C++ com **Qt** em **Linux SoC**.
   - Controle em malha fechada (PID) de pressão, RPM e vazão, com rotinas de calibração.
   - Mecanismos de segurança (desligamento e alertas) e automação sequencial / máquinas de estados.
